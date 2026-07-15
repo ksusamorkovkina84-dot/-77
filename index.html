@@ -1,0 +1,754 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Невский Берег — Агентство недвижимости Санкт-Петербурга</title>
+<meta name="description" content="Агентство недвижимости Невский Берег в Санкт-Петербурге. Более 7 лет опыта, 5000+ довольных клиентов. Покупка, продажа и аренда квартир.">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<!-- NAV -->
+<nav class="nav" id="nav">
+  <a href="index.html" class="nav-logo">
+    <span class="nav-logo-name">Невский Берег</span>
+    <span class="nav-logo-tag">Агентство недвижимости</span>
+  </a>
+  <div class="nav-links">
+    <a href="index.html" class="nav-link active">Главная</a>
+    <a href="catalog.html" class="nav-link">Каталог</a>
+    <a href="services.html" class="nav-link">Услуги</a>
+    <a href="cases.html" class="nav-link">Кейсы</a>
+    <a href="about.html" class="nav-link">О нас</a>
+    <a href="blog.html" class="nav-link">Блог</a>
+    <a href="contacts.html" class="nav-link">Контакты</a>
+  </div>
+  <div class="nav-actions">
+    <a href="tel:+78123459090" class="nav-phone">+7 (812) 345-90-90</a>
+    <a href="contacts.html" class="btn btn-primary btn-sm">Получить консультацию</a>
+  </div>
+  <button class="nav-burger" aria-label="Меню">
+    <span></span><span></span><span></span>
+  </button>
+</nav>
+
+<!-- MOBILE MENU -->
+<nav class="nav-mobile">
+  <a href="index.html" class="nav-link">Главная</a>
+  <a href="catalog.html" class="nav-link">Каталог</a>
+  <a href="services.html" class="nav-link">Услуги</a>
+  <a href="cases.html" class="nav-link">Кейсы</a>
+  <a href="about.html" class="nav-link">О нас</a>
+  <a href="blog.html" class="nav-link">Блог</a>
+  <a href="contacts.html" class="nav-link">Контакты</a>
+  <a href="tel:+78123459090" class="btn btn-primary" style="margin-top:16px;">+7 (812) 345-90-90</a>
+</nav>
+
+<!-- HERO -->
+<section class="hero">
+  <div class="hero-bg"></div>
+  <canvas id="hero-canvas"></canvas>
+  <div class="hero-noise"></div>
+
+  <div class="container" style="display:flex;align-items:center;gap:48px;width:100%;">
+    <div class="hero-content">
+      <div class="hero-eyebrow load-1">
+        <span class="hero-eyebrow-dot"></span>
+        Санкт-Петербург · С 2018 года
+      </div>
+      <h1 class="hero-title load-2">
+        Ваш дом<br>
+        у берегов <em>Невы</em>
+      </h1>
+      <p class="hero-subtitle load-3">
+        Агентство недвижимости «Невский Берег» — 7 лет находим идеальные объекты для жизни и инвестиций в Петербурге. Персональный подход, прозрачные сделки, результат.
+      </p>
+      <div class="hero-ctas load-4">
+        <a href="catalog.html" class="btn btn-primary btn-lg">
+          Смотреть каталог
+          <svg width="16" height="16" viewBox="0 0 16 16" fill="none"><path d="M3 8H13M13 8L8 3M13 8L8 13" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg>
+        </a>
+        <a href="contacts.html" class="btn btn-secondary btn-lg">Бесплатная консультация</a>
+      </div>
+      <div class="hero-stats load-5">
+        <div class="stat-item">
+          <div class="stat-number"><span data-counter data-target="7" data-suffix="+">7+</span></div>
+          <div class="stat-label">лет на рынке</div>
+        </div>
+        <div class="stat-divider"></div>
+        <div class="stat-item">
+          <div class="stat-number"><span data-counter data-target="5000" data-suffix="+">5000+</span></div>
+          <div class="stat-label">довольных клиентов</div>
+        </div>
+        <div class="stat-divider"></div>
+        <div class="stat-item">
+          <div class="stat-number"><span data-counter data-target="1200" data-suffix="+">1200+</span></div>
+          <div class="stat-label">закрытых сделок</div>
+        </div>
+        <div class="stat-divider"></div>
+        <div class="stat-item">
+          <div class="stat-number"><span data-counter data-target="98" data-suffix="%">98%</span></div>
+          <div class="stat-label">рекомендуют нас</div>
+        </div>
+      </div>
+    </div>
+
+    <!-- SPb City SVG -->
+    <div class="hero-visual" style="position:relative;z-index:3;flex-shrink:0;">
+      <svg viewBox="0 0 560 480" fill="none" xmlns="http://www.w3.org/2000/svg" class="hero-city-svg">
+        <defs>
+          <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+            <stop offset="0%" stop-color="#deeefb"/>
+            <stop offset="100%" stop-color="#aed6f1" stop-opacity="0.3"/>
+          </linearGradient>
+          <linearGradient id="water" x1="0" y1="0" x2="0" y2="1">
+            <stop offset="0%" stop-color="#7fb8e4" stop-opacity="0.6"/>
+            <stop offset="100%" stop-color="#2e86c1" stop-opacity="0.2"/>
+          </linearGradient>
+          <linearGradient id="b1" x1="0" y1="0" x2="0" y2="1">
+            <stop offset="0%" stop-color="#1f6999"/>
+            <stop offset="100%" stop-color="#164f75"/>
+          </linearGradient>
+          <linearGradient id="b2" x1="0" y1="0" x2="0" y2="1">
+            <stop offset="0%" stop-color="#2e86c1"/>
+            <stop offset="100%" stop-color="#1f6999"/>
+          </linearGradient>
+          <linearGradient id="b3" x1="0" y1="0" x2="0" y2="1">
+            <stop offset="0%" stop-color="#4e9fd3"/>
+            <stop offset="100%" stop-color="#2e86c1"/>
+          </linearGradient>
+          <filter id="blur1"><feGaussianBlur stdDeviation="3"/></filter>
+          <filter id="glow"><feGaussianBlur stdDeviation="8" result="blur"/><feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+        </defs>
+
+        <!-- Sky -->
+        <rect width="560" height="480" fill="url(#sky)" rx="24"/>
+
+        <!-- Clouds -->
+        <ellipse cx="80" cy="60" rx="55" ry="20" fill="white" fill-opacity="0.6"/>
+        <ellipse cx="120" cy="50" rx="40" ry="15" fill="white" fill-opacity="0.5"/>
+        <ellipse cx="420" cy="80" rx="65" ry="22" fill="white" fill-opacity="0.5"/>
+        <ellipse cx="460" cy="70" rx="45" ry="16" fill="white" fill-opacity="0.4"/>
+
+        <!-- Far buildings (blurred) -->
+        <rect x="20" y="200" width="40" height="180" fill="#aed6f1" fill-opacity="0.3" filter="url(#blur1)"/>
+        <rect x="70" y="220" width="30" height="160" fill="#aed6f1" fill-opacity="0.3" filter="url(#blur1)"/>
+        <rect x="480" y="180" width="45" height="200" fill="#aed6f1" fill-opacity="0.3" filter="url(#blur1)"/>
+        <rect x="510" y="200" width="35" height="180" fill="#aed6f1" fill-opacity="0.3" filter="url(#blur1)"/>
+
+        <!-- Building 1 - Classic SPb (center) -->
+        <rect x="180" y="140" width="120" height="240" fill="url(#b1)" rx="4"/>
+        <!-- Columns -->
+        <rect x="193" y="175" width="8" height="205" fill="#164f75"/>
+        <rect x="210" y="175" width="8" height="205" fill="#164f75"/>
+        <rect x="227" y="175" width="8" height="205" fill="#164f75"/>
+        <rect x="265" y="175" width="8" height="205" fill="#164f75"/>
+        <rect x="282" y="175" width="8" height="205" fill="#164f75"/>
+        <!-- Pediment -->
+        <polygon points="165,140 240,105 315,140" fill="url(#b1)"/>
+        <polygon points="178,140 240,112 302,140" fill="#1f6999"/>
+        <!-- Statue on top -->
+        <line x1="240" y1="105" x2="240" y2="88" stroke="#aed6f1" stroke-width="2.5"/>
+        <circle cx="240" cy="85" r="5" fill="#aed6f1"/>
+        <!-- Windows -->
+        <rect x="197" y="200" width="18" height="22" fill="#aed6f1" fill-opacity="0.7" rx="1"/>
+        <rect x="223" y="200" width="18" height="22" fill="#aed6f1" fill-opacity="0.7" rx="1"/>
+        <rect x="249" y="200" width="18" height="22" fill="#aed6f1" fill-opacity="0.7" rx="1"/>
+        <rect x="275" y="200" width="18" height="22" fill="#aed6f1" fill-opacity="0.7" rx="1"/>
+        <rect x="197" y="235" width="18" height="22" fill="#aed6f1" fill-opacity="0.6" rx="1"/>
+        <rect x="223" y="235" width="18" height="22" fill="#aed6f1" fill-opacity="0.6" rx="1"/>
+        <rect x="249" y="235" width="18" height="22" fill="#aed6f1" fill-opacity="0.6" rx="1"/>
+        <rect x="275" y="235" width="18" height="22" fill="#aed6f1" fill-opacity="0.6" rx="1"/>
+        <rect x="197" y="270" width="18" height="22" fill="#aed6f1" fill-opacity="0.5" rx="1"/>
+        <rect x="223" y="270" width="18" height="22" fill="#aed6f1" fill-opacity="0.5" rx="1"/>
+        <rect x="249" y="270" width="18" height="22" fill="#aed6f1" fill-opacity="0.5" rx="1"/>
+        <rect x="275" y="270" width="18" height="22" fill="#aed6f1" fill-opacity="0.5" rx="1"/>
+        <!-- Door -->
+        <rect x="225" y="330" width="30" height="50" fill="#aed6f1" fill-opacity="0.5" rx="15 15 0 0"/>
+
+        <!-- Building 2 - Modern glass left -->
+        <rect x="80" y="200" width="85" height="180" fill="url(#b2)" rx="4"/>
+        <!-- Glass facade -->
+        <rect x="84" y="204" width="77" height="172" fill="url(#b3)" fill-opacity="0.3" rx="2"/>
+        <!-- Windows -->
+        <rect x="90" y="215" width="22" height="14" fill="white" fill-opacity="0.4" rx="1"/>
+        <rect x="120" y="215" width="22" height="14" fill="white" fill-opacity="0.4" rx="1"/>
+        <rect x="90" y="237" width="22" height="14" fill="white" fill-opacity="0.5" rx="1"/>
+        <rect x="120" y="237" width="22" height="14" fill="white" fill-opacity="0.5" rx="1"/>
+        <rect x="90" y="259" width="22" height="14" fill="white" fill-opacity="0.4" rx="1"/>
+        <rect x="120" y="259" width="22" height="14" fill="white" fill-opacity="0.4" rx="1"/>
+        <rect x="90" y="281" width="22" height="14" fill="white" fill-opacity="0.3" rx="1"/>
+        <rect x="120" y="281" width="22" height="14" fill="white" fill-opacity="0.3" rx="1"/>
+        <rect x="90" y="303" width="22" height="14" fill="white" fill-opacity="0.3" rx="1"/>
+        <rect x="120" y="303" width="22" height="14" fill="white" fill-opacity="0.3" rx="1"/>
+        <rect x="90" y="325" width="22" height="14" fill="white" fill-opacity="0.2" rx="1"/>
+        <rect x="120" y="325" width="22" height="14" fill="white" fill-opacity="0.2" rx="1"/>
+        <!-- Roof line -->
+        <rect x="80" y="196" width="85" height="6" fill="#4e9fd3"/>
+
+        <!-- Building 3 - Tower right -->
+        <rect x="345" y="160" width="100" height="220" fill="url(#b1)" rx="4"/>
+        <!-- Glass strips -->
+        <rect x="350" y="165" width="12" height="210" fill="#4e9fd3" fill-opacity="0.5"/>
+        <rect x="370" y="165" width="12" height="210" fill="#4e9fd3" fill-opacity="0.5"/>
+        <rect x="390" y="165" width="12" height="210" fill="#4e9fd3" fill-opacity="0.5"/>
+        <rect x="410" y="165" width="12" height="210" fill="#4e9fd3" fill-opacity="0.5"/>
+        <rect x="430" y="165" width="12" height="210" fill="#4e9fd3" fill-opacity="0.5"/>
+        <!-- Spire -->
+        <polygon points="395,130 405,160 385,160" fill="#1f6999"/>
+        <line x1="395" y1="100" x2="395" y2="130" stroke="#aed6f1" stroke-width="2"/>
+        <circle cx="395" cy="98" r="4" fill="#4e9fd3" filter="url(#glow)"/>
+
+        <!-- Ground -->
+        <rect x="0" y="375" width="560" height="10" fill="#164f75" fill-opacity="0.3"/>
+
+        <!-- Water - Neva -->
+        <rect x="0" y="380" width="560" height="100" fill="url(#water)" rx="0 0 24 24"/>
+        <!-- Reflections -->
+        <rect x="190" y="385" width="4" height="90" fill="white" fill-opacity="0.12" transform="skewX(-2)"/>
+        <rect x="240" y="385" width="4" height="90" fill="white" fill-opacity="0.1" transform="skewX(2)"/>
+        <rect x="355" y="385" width="4" height="90" fill="white" fill-opacity="0.12" transform="skewX(-1)"/>
+        <!-- Water ripples -->
+        <ellipse cx="280" cy="420" rx="200" ry="8" fill="white" fill-opacity="0.08"/>
+        <ellipse cx="280" cy="440" rx="240" ry="6" fill="white" fill-opacity="0.06"/>
+        <ellipse cx="280" cy="458" rx="200" ry="5" fill="white" fill-opacity="0.05"/>
+
+        <!-- Sun reflection on water -->
+        <ellipse cx="450" cy="395" rx="50" ry="6" fill="white" fill-opacity="0.2"/>
+      </svg>
+    </div>
+  </div>
+</section>
+
+<!-- LOGOS BAR -->
+<section class="section-white" style="padding:40px 0;">
+  <div class="container">
+    <p class="eyebrow" style="justify-content:center;margin-bottom:24px;">Наши партнёры</p>
+    <div class="logos-bar">
+      <div class="logo-item">ЛСР Недвижимость</div>
+      <div class="logo-item">Группа ПИК</div>
+      <div class="logo-item">Сбер</div>
+      <div class="logo-item">ВТБ Банк</div>
+      <div class="logo-item">Setl City</div>
+      <div class="logo-item">РосСтройИнвест</div>
+    </div>
+  </div>
+</section>
+
+<!-- STATS -->
+<section class="stats-section">
+  <div class="container">
+    <div class="stats-grid">
+      <div class="stats-item reveal">
+        <div class="stats-number"><span data-counter data-target="7" data-suffix="+">7+</span></div>
+        <div class="stats-label">лет на рынке недвижимости СПб</div>
+      </div>
+      <div class="stats-item reveal">
+        <div class="stats-number"><span data-counter data-target="5000" data-suffix="+">5000+</span></div>
+        <div class="stats-label">клиентов нашли своё жильё</div>
+      </div>
+      <div class="stats-item reveal">
+        <div class="stats-number"><span data-counter data-target="23" data-suffix=" дня">23 дня</span></div>
+        <div class="stats-label">среднее время продажи объекта</div>
+      </div>
+      <div class="stats-item reveal">
+        <div class="stats-number"><span data-counter data-target="4.9" data-suffix="★">4.9★</span></div>
+        <div class="stats-label">рейтинг на Яндекс.Картах</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FEATURED PROPERTIES -->
+<section class="section section-white">
+  <div class="container">
+    <div class="section-header-flex">
+      <div>
+        <p class="eyebrow">Каталог объектов</p>
+        <h2 class="section-title">Актуальные<br>предложения</h2>
+      </div>
+      <a href="catalog.html" class="btn btn-secondary">
+        Все объекты
+        <svg width="14" height="14" viewBox="0 0 14 14" fill="none"><path d="M1 7H13M13 7L7 1M13 7L7 13" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg>
+      </a>
+    </div>
+
+    <div class="grid-3 stagger">
+      <!-- Card 1 -->
+      <div class="property-card reveal-scale">
+        <div class="property-img">
+          <span class="property-badge">Продажа</span>
+          <button class="property-fav" aria-label="В избранное">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/></svg>
+          </button>
+          <svg viewBox="0 0 400 220" xmlns="http://www.w3.org/2000/svg">
+            <defs><linearGradient id="sky1" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#c8e3f5"/><stop offset="100%" stop-color="#e8f4fb"/></linearGradient><linearGradient id="bld1" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#2e86c1"/><stop offset="100%" stop-color="#1f6999"/></linearGradient></defs>
+            <rect width="400" height="220" fill="url(#sky1)"/>
+            <ellipse cx="320" cy="55" rx="70" ry="22" fill="white" fill-opacity="0.6"/>
+            <rect x="60" y="80" width="280" height="140" fill="url(#bld1)" rx="4"/>
+            <rect x="70" y="90" width="260" height="125" fill="#1f6999" fill-opacity="0.3" rx="2"/>
+            <rect x="75" y="100" width="35" height="20" fill="white" fill-opacity="0.5" rx="2"/>
+            <rect x="120" y="100" width="35" height="20" fill="white" fill-opacity="0.5" rx="2"/>
+            <rect x="165" y="100" width="35" height="20" fill="white" fill-opacity="0.5" rx="2"/>
+            <rect x="210" y="100" width="35" height="20" fill="white" fill-opacity="0.5" rx="2"/>
+            <rect x="255" y="100" width="35" height="20" fill="white" fill-opacity="0.5" rx="2"/>
+            <rect x="300" y="100" width="35" height="20" fill="white" fill-opacity="0.5" rx="2"/>
+            <rect x="75" y="132" width="35" height="20" fill="white" fill-opacity="0.4" rx="2"/>
+            <rect x="120" y="132" width="35" height="20" fill="white" fill-opacity="0.4" rx="2"/>
+            <rect x="165" y="132" width="35" height="20" fill="white" fill-opacity="0.4" rx="2"/>
+            <rect x="210" y="132" width="35" height="20" fill="white" fill-opacity="0.4" rx="2"/>
+            <rect x="255" y="132" width="35" height="20" fill="white" fill-opacity="0.4" rx="2"/>
+            <rect x="300" y="132" width="35" height="20" fill="white" fill-opacity="0.4" rx="2"/>
+            <rect x="75" y="164" width="35" height="20" fill="white" fill-opacity="0.3" rx="2"/>
+            <rect x="165" y="164" width="35" height="20" fill="white" fill-opacity="0.3" rx="2"/>
+            <rect x="255" y="164" width="35" height="20" fill="white" fill-opacity="0.3" rx="2"/>
+            <rect x="155" y="170" width="90" height="50" fill="#164f75" rx="2 2 0 0"/>
+            <rect x="190" y="185" width="20" height="35" fill="#aed6f1" fill-opacity="0.4" rx="2"/>
+            <rect x="0" y="210" width="400" height="10" fill="#aed6f1" fill-opacity="0.3"/>
+          </svg>
+        </div>
+        <div class="property-body">
+          <div class="property-price">18 500 000 ₽</div>
+          <div class="property-price-sub">309 167 ₽/м²</div>
+          <div class="property-name">3-комнатная квартира у Невы</div>
+          <div class="property-address">
+            <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 10c0 7-9 13-9 13S3 17 3 10a9 9 0 1 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+            Петроградский р-н, наб. Карповки
+          </div>
+          <div class="property-params">
+            <span class="property-param"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="18" height="18" rx="2"/><path d="M3 9h18M9 21V9"/></svg>60 м²</span>
+            <span class="property-param"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/></svg>3 комн.</span>
+            <span class="property-param"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 21h18M3 7v1a3 3 0 0 0 6 0V7m0 1a3 3 0 0 0 6 0V7m0 1a3 3 0 0 0 6 0V7H3"/></svg>7/12 эт.</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- Card 2 -->
+      <div class="property-card reveal-scale">
+        <div class="property-img">
+          <span class="property-badge badge-rent">Аренда</span>
+          <button class="property-fav" aria-label="В избранное">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/></svg>
+          </button>
+          <svg viewBox="0 0 400 220" xmlns="http://www.w3.org/2000/svg">
+            <defs><linearGradient id="sky2" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#b8d4f0"/><stop offset="100%" stop-color="#dceef8"/></linearGradient></defs>
+            <rect width="400" height="220" fill="url(#sky2)"/>
+            <rect x="0" y="200" width="400" height="20" fill="#aed6f1" fill-opacity="0.3"/>
+            <!-- Classic SPb building -->
+            <rect x="40" y="60" width="320" height="160" fill="#d4e8f5" rx="4"/>
+            <rect x="40" y="55" width="320" height="10" fill="#c8dff0"/>
+            <!-- Columns -->
+            <rect x="80" y="80" width="12" height="140" fill="#b8d4ea"/>
+            <rect x="110" y="80" width="12" height="140" fill="#b8d4ea"/>
+            <rect x="278" y="80" width="12" height="140" fill="#b8d4ea"/>
+            <rect x="308" y="80" width="12" height="140" fill="#b8d4ea"/>
+            <!-- Archways -->
+            <path d="M92 160 Q105 145 118 160" fill="none" stroke="#9fc5e0" stroke-width="2"/>
+            <path d="M280 160 Q293 145 306 160" fill="none" stroke="#9fc5e0" stroke-width="2"/>
+            <!-- Windows classical -->
+            <rect x="60" y="90" width="28" height="36" fill="white" fill-opacity="0.6" rx="14 14 2 2"/>
+            <rect x="135" y="90" width="28" height="36" fill="white" fill-opacity="0.6" rx="14 14 2 2"/>
+            <rect x="186" y="90" width="28" height="36" fill="white" fill-opacity="0.7" rx="14 14 2 2"/>
+            <rect x="237" y="90" width="28" height="36" fill="white" fill-opacity="0.6" rx="14 14 2 2"/>
+            <rect x="312" y="90" width="28" height="36" fill="white" fill-opacity="0.6" rx="14 14 2 2"/>
+            <rect x="60" y="148" width="28" height="36" fill="white" fill-opacity="0.5" rx="14 14 2 2"/>
+            <rect x="135" y="148" width="28" height="36" fill="white" fill-opacity="0.5" rx="14 14 2 2"/>
+            <rect x="237" y="148" width="28" height="36" fill="white" fill-opacity="0.5" rx="14 14 2 2"/>
+            <rect x="312" y="148" width="28" height="36" fill="white" fill-opacity="0.5" rx="14 14 2 2"/>
+            <!-- Door -->
+            <rect x="182" y="168" width="36" height="52" fill="white" fill-opacity="0.4" rx="18 18 2 2"/>
+            <!-- Pediment -->
+            <polygon points="100,55 200,22 300,55" fill="#c8dff0"/>
+            <polygon points="120,55 200,28 280,55" fill="#d4e8f5"/>
+          </svg>
+        </div>
+        <div class="property-body">
+          <div class="property-price">85 000 ₽/мес</div>
+          <div class="property-price-sub">долгосрочная аренда</div>
+          <div class="property-name">Студия в историческом центре</div>
+          <div class="property-address">
+            <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 10c0 7-9 13-9 13S3 17 3 10a9 9 0 1 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+            Центральный р-н, ул. Рубинштейна
+          </div>
+          <div class="property-params">
+            <span class="property-param"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="18" height="18" rx="2"/><path d="M3 9h18M9 21V9"/></svg>38 м²</span>
+            <span class="property-param"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/></svg>студия</span>
+            <span class="property-param"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 21h18M3 7v1a3 3 0 0 0 6 0V7m0 1a3 3 0 0 0 6 0V7m0 1a3 3 0 0 0 6 0V7H3"/></svg>4/5 эт.</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- Card 3 -->
+      <div class="property-card reveal-scale">
+        <div class="property-img">
+          <span class="property-badge">Продажа</span>
+          <button class="property-fav" aria-label="В избранное">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/></svg>
+          </button>
+          <svg viewBox="0 0 400 220" xmlns="http://www.w3.org/2000/svg">
+            <defs><linearGradient id="sky3" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#0d2a45"/><stop offset="100%" stop-color="#1a4a75"/></linearGradient><linearGradient id="tower" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#4e9fd3"/><stop offset="100%" stop-color="#2e86c1"/></linearGradient></defs>
+            <rect width="400" height="220" fill="url(#sky3)"/>
+            <!-- Night city - lights -->
+            <circle cx="50" cy="100" r="2" fill="white" fill-opacity="0.6"/>
+            <circle cx="80" cy="85" r="1.5" fill="white" fill-opacity="0.4"/>
+            <circle cx="350" cy="95" r="2" fill="white" fill-opacity="0.5"/>
+            <circle cx="380" cy="70" r="1.5" fill="white" fill-opacity="0.3"/>
+            <!-- Glass tower -->
+            <rect x="120" y="30" width="160" height="190" fill="url(#tower)" rx="6"/>
+            <!-- Glass reflection bands -->
+            <rect x="126" y="36" width="20" height="178" fill="white" fill-opacity="0.12" rx="2"/>
+            <rect x="154" y="36" width="20" height="178" fill="white" fill-opacity="0.08" rx="2"/>
+            <rect x="182" y="36" width="20" height="178" fill="white" fill-opacity="0.1" rx="2"/>
+            <rect x="210" y="36" width="20" height="178" fill="white" fill-opacity="0.08" rx="2"/>
+            <rect x="238" y="36" width="20" height="178" fill="white" fill-opacity="0.12" rx="2"/>
+            <rect x="266" y="36" width="8" height="178" fill="white" fill-opacity="0.07" rx="2"/>
+            <!-- Lit windows -->
+            <rect x="131" y="50" width="14" height="10" fill="#ffe066" fill-opacity="0.9" rx="1"/>
+            <rect x="155" y="65" width="14" height="10" fill="#ffe066" fill-opacity="0.8" rx="1"/>
+            <rect x="195" y="50" width="14" height="10" fill="#ffe066" fill-opacity="0.9" rx="1"/>
+            <rect x="225" y="80" width="14" height="10" fill="#ffe066" fill-opacity="0.7" rx="1"/>
+            <rect x="249" y="55" width="14" height="10" fill="#ffe066" fill-opacity="0.8" rx="1"/>
+            <rect x="131" y="90" width="14" height="10" fill="#aed6f1" fill-opacity="0.6" rx="1"/>
+            <rect x="185" y="110" width="14" height="10" fill="#aed6f1" fill-opacity="0.5" rx="1"/>
+            <rect x="235" y="120" width="14" height="10" fill="#aed6f1" fill-opacity="0.6" rx="1"/>
+            <!-- Spire -->
+            <polygon points="200,0 210,30 190,30" fill="#7fb8e4"/>
+            <circle cx="200" cy="0" r="3" fill="#ffe066"/>
+            <!-- Water reflection -->
+            <rect x="0" y="200" width="400" height="20" fill="#0d2a45"/>
+            <rect x="120" y="202" width="160" height="18" fill="#2e86c1" fill-opacity="0.4"/>
+          </svg>
+        </div>
+        <div class="property-body">
+          <div class="property-price">45 800 000 ₽</div>
+          <div class="property-price-sub">508 889 ₽/м²</div>
+          <div class="property-name">Пентхаус · Петроградская сторона</div>
+          <div class="property-address">
+            <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 10c0 7-9 13-9 13S3 17 3 10a9 9 0 1 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+            Петроградский р-н, пр. Медиков
+          </div>
+          <div class="property-params">
+            <span class="property-param"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="18" height="18" rx="2"/><path d="M3 9h18M9 21V9"/></svg>90 м²</span>
+            <span class="property-param"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/></svg>3 комн.</span>
+            <span class="property-param"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 21h18M3 7v1a3 3 0 0 0 6 0V7m0 1a3 3 0 0 0 6 0V7m0 1a3 3 0 0 0 6 0V7H3"/></svg>22/22 эт.</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- WHY US BENTO -->
+<section class="section">
+  <div class="container">
+    <div class="section-header" style="text-align:center;margin-bottom:48px;">
+      <p class="eyebrow" style="justify-content:center;">Почему выбирают нас</p>
+      <h2 class="section-title">7 лет. 5 000 клиентов.<br><em style="font-family:var(--font-display);font-style:italic;color:var(--accent);">Результат — наш стандарт</em></h2>
+    </div>
+
+    <div class="bento-grid">
+      <!-- Big cell -->
+      <div class="bento-cell bento-lg bento-cell-blue reveal">
+        <div style="position:relative;z-index:1;">
+          <div style="font-size:13px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:rgba(255,255,255,.6);margin-bottom:16px;">Наш подход</div>
+          <h3 style="font-family:var(--font-display);font-size:clamp(28px,3vw,40px);font-weight:300;color:#fff;line-height:1.1;letter-spacing:-.02em;margin-bottom:20px;">Персональный<br>агент на каждую<br>сделку</h3>
+          <p style="font-size:15px;color:rgba(255,255,255,.75);line-height:1.65;max-width:420px;margin-bottom:28px;">Вы работаете с одним специалистом от первого звонка до подписания договора. Никакой смены менеджеров, никаких потерянных деталей.</p>
+          <a href="about.html" class="btn btn-white btn-sm">Наша команда →</a>
+        </div>
+        <div style="position:absolute;right:-20px;bottom:-30px;width:220px;height:220px;background:radial-gradient(circle,rgba(174,214,241,.2),transparent 70%);border-radius:50%;"></div>
+      </div>
+      <!-- Right col -->
+      <div class="bento-cell bento-md reveal" style="display:flex;flex-direction:column;justify-content:space-between;">
+        <div>
+          <div style="font-size:48px;margin-bottom:12px;">⚡</div>
+          <div style="font-family:var(--font-display);font-size:28px;font-weight:300;color:var(--text-primary);margin-bottom:8px;letter-spacing:-.02em;">23 дня</div>
+          <div style="font-size:15px;color:var(--text-secondary);">Среднее время продажи объекта — вдвое быстрее рынка</div>
+        </div>
+        <div style="width:100%;height:3px;background:linear-gradient(90deg,var(--blue-200),var(--blue-500));border-radius:3px;margin-top:24px;"></div>
+      </div>
+
+      <!-- Bottom row -->
+      <div class="bento-cell bento-sm bento-cell-soft reveal">
+        <div style="font-size:36px;margin-bottom:16px;">🏆</div>
+        <div style="font-size:16px;font-weight:700;color:var(--text-primary);margin-bottom:8px;">Топ-3 в СПб</div>
+        <div style="font-size:14px;color:var(--text-secondary);">По версии РБК Недвижимость 2023–2024</div>
+      </div>
+      <div class="bento-cell bento-sm2 reveal">
+        <div style="font-size:36px;margin-bottom:16px;">🔒</div>
+        <div style="font-size:16px;font-weight:700;color:var(--text-primary);margin-bottom:8px;">Юридическая чистота</div>
+        <div style="font-size:14px;color:var(--text-secondary);">Полная проверка объекта: история, обременения, риски</div>
+      </div>
+      <div class="bento-cell bento-sm3 reveal">
+        <div style="font-size:36px;margin-bottom:16px;">💳</div>
+        <div style="font-size:16px;font-weight:700;color:var(--text-primary);margin-bottom:8px;">Ипотека за 3 дня</div>
+        <div style="font-size:14px;color:var(--text-secondary);">Одобрение в 15 банках-партнёрах без лишних визитов</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- SERVICES PREVIEW -->
+<section class="section section-alt">
+  <div class="container">
+    <div class="section-header">
+      <p class="eyebrow">Наши услуги</p>
+      <h2 class="section-title">Полный спектр<br>услуг с недвижимостью</h2>
+    </div>
+    <div class="grid-3 stagger">
+      <div class="service-card reveal">
+        <div class="service-icon">
+          <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/><polyline points="9,22 9,12 15,12 15,22"/></svg>
+        </div>
+        <div class="service-title">Покупка недвижимости</div>
+        <div class="service-desc">Подбор объекта под ваши требования и бюджет, переговоры с продавцом, полное юридическое сопровождение до ключей.</div>
+        <a href="services.html" class="service-link">Подробнее <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12H19M19 12L12 5M19 12L12 19"/></svg></a>
+      </div>
+      <div class="service-card reveal">
+        <div class="service-icon">
+          <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><path d="M12 8v4l3 3"/></svg>
+        </div>
+        <div class="service-title">Продажа объекта</div>
+        <div class="service-desc">Профессиональная оценка, маркетинговый план, размещение на 30+ площадках, фотосъёмка и 3D-тур. Продаём быстро и выгодно.</div>
+        <a href="services.html" class="service-link">Подробнее <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12H19M19 12L12 5M19 12L12 19"/></svg></a>
+      </div>
+      <div class="service-card reveal">
+        <div class="service-icon">
+          <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="3" width="20" height="14" rx="2"/><path d="M8 21H16M12 17v4"/></svg>
+        </div>
+        <div class="service-title">Аренда</div>
+        <div class="service-desc">Долгосрочная и краткосрочная аренда. Помогаем и арендаторам, и собственникам. Договор, проверка арендатора, контроль оплаты.</div>
+        <a href="services.html" class="service-link">Подробнее <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12H19M19 12L12 5M19 12L12 19"/></svg></a>
+      </div>
+      <div class="service-card reveal">
+        <div class="service-icon">
+          <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 2L2 7l10 5 10-5-10-5z"/><path d="M2 17l10 5 10-5M2 12l10 5 10-5"/></svg>
+        </div>
+        <div class="service-title">Ипотечный брокеридж</div>
+        <div class="service-desc">Подбор лучших условий из 15+ банков, помощь с документами, одобрение за 3 дня. Экономим до 3% от суммы кредита.</div>
+        <a href="services.html" class="service-link">Подробнее <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12H19M19 12L12 5M19 12L12 19"/></svg></a>
+      </div>
+      <div class="service-card reveal">
+        <div class="service-icon">
+          <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14,2 14,8 20,8"/><line x1="16" y1="13" x2="8" y2="13"/><line x1="16" y1="17" x2="8" y2="17"/><polyline points="10,9 9,9 8,9"/></svg>
+        </div>
+        <div class="service-title">Юридическое сопровождение</div>
+        <div class="service-desc">Проверка юридической чистоты, составление и проверка договоров, сопровождение регистрации права собственности.</div>
+        <a href="services.html" class="service-link">Подробнее <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12H19M19 12L12 5M19 12L12 19"/></svg></a>
+      </div>
+      <div class="service-card reveal">
+        <div class="service-icon">
+          <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="22,12 18,12 15,21 9,3 6,12 2,12"/></svg>
+        </div>
+        <div class="service-title">Инвестиции в недвижимость</div>
+        <div class="service-desc">Аналитика рынка, подбор инвестиционных объектов, расчёт доходности. Средняя доходность наших клиентов — 12% годовых.</div>
+        <a href="services.html" class="service-link">Подробнее <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12H19M19 12L12 5M19 12L12 19"/></svg></a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- TESTIMONIALS -->
+<section class="section section-white">
+  <div class="container">
+    <div class="section-header">
+      <p class="eyebrow">Отзывы клиентов</p>
+      <h2 class="section-title">Что говорят<br>о нас клиенты</h2>
+    </div>
+    <div class="grid-3 stagger">
+      <div class="review-card reveal">
+        <svg class="review-quote-icon" viewBox="0 0 32 32" fill="none"><path d="M10 12C6.686 12 4 14.686 4 18v8h8v-8H6c0-2.206 1.794-4 4-4V12zm14 0c-3.314 0-6 2.686-6 6v8h8v-8h-6c0-2.206 1.794-4 4-4V12z" fill="currentColor"/></svg>
+        <div class="review-stars">★★★★★</div>
+        <p class="review-text">«Продавали двушку на Васильевском острове — думали, займёт полгода. Невский Берег продал за 18 дней и на 200 000 дороже нашей цены. Всё прозрачно, никаких сюрпризов.»</p>
+        <div class="review-author">
+          <div class="review-avatar">
+            <svg viewBox="0 0 44 44" fill="none"><circle cx="22" cy="22" r="22" fill="#deeefb"/><circle cx="22" cy="18" r="8" fill="#aed6f1"/><ellipse cx="22" cy="36" rx="12" ry="8" fill="#aed6f1"/></svg>
+          </div>
+          <div>
+            <div class="review-name">Светлана Морозова</div>
+            <div class="review-deal">Продажа, Васильевский остров</div>
+          </div>
+        </div>
+      </div>
+      <div class="review-card reveal">
+        <svg class="review-quote-icon" viewBox="0 0 32 32" fill="none"><path d="M10 12C6.686 12 4 14.686 4 18v8h8v-8H6c0-2.206 1.794-4 4-4V12zm14 0c-3.314 0-6 2.686-6 6v8h8v-8h-6c0-2.206 1.794-4 4-4V12z" fill="currentColor"/></svg>
+        <div class="review-stars">★★★★★</div>
+        <p class="review-text">«Переехали из Москвы, не знали рынок вообще. Алексей из Невского Берега за неделю показал 12 квартир, объяснил плюсы каждого района. Купили на Петроградке — счастливы!»</p>
+        <div class="review-author">
+          <div class="review-avatar">
+            <svg viewBox="0 0 44 44" fill="none"><circle cx="22" cy="22" r="22" fill="#e8f4fb"/><circle cx="22" cy="18" r="8" fill="#7fb8e4"/><ellipse cx="22" cy="36" rx="12" ry="8" fill="#7fb8e4"/></svg>
+          </div>
+          <div>
+            <div class="review-name">Андрей и Марина Ковалёвы</div>
+            <div class="review-deal">Покупка, Петроградский р-н</div>
+          </div>
+        </div>
+      </div>
+      <div class="review-card reveal">
+        <svg class="review-quote-icon" viewBox="0 0 32 32" fill="none"><path d="M10 12C6.686 12 4 14.686 4 18v8h8v-8H6c0-2.206 1.794-4 4-4V12zm14 0c-3.314 0-6 2.686-6 6v8h8v-8h-6c0-2.206 1.794-4 4-4V12z" fill="currentColor"/></svg>
+        <div class="review-stars">★★★★★</div>
+        <p class="review-text">«Ипотечный брокер агентства одобрил мне кредит там, где я сам не смог. Ставка на 1.2% ниже, чем я нашёл самостоятельно. Это 180 000 рублей экономии за 10 лет.»</p>
+        <div class="review-author">
+          <div class="review-avatar">
+            <svg viewBox="0 0 44 44" fill="none"><circle cx="22" cy="22" r="22" fill="#deeefb"/><circle cx="22" cy="18" r="8" fill="#4e9fd3"/><ellipse cx="22" cy="36" rx="12" ry="8" fill="#4e9fd3"/></svg>
+          </div>
+          <div>
+            <div class="review-name">Дмитрий Соколов</div>
+            <div class="review-deal">Ипотека + покупка, Московский р-н</div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div style="text-align:center;margin-top:40px;">
+      <a href="reviews.html" class="btn btn-secondary">Все отзывы <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12H19M19 12L12 5M19 12L12 19"/></svg></a>
+    </div>
+  </div>
+</section>
+
+<!-- BLOG PREVIEW -->
+<section class="section">
+  <div class="container">
+    <div class="section-header-flex">
+      <div>
+        <p class="eyebrow">Блог и советы</p>
+        <h2 class="section-title">Полезные материалы<br>для покупателей и инвесторов</h2>
+      </div>
+      <a href="blog.html" class="btn btn-secondary">Все статьи <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12H19M19 12L12 5M19 12L12 19"/></svg></a>
+    </div>
+    <div class="grid-3 stagger">
+      <div class="blog-card reveal">
+        <div class="blog-img">
+          <svg viewBox="0 0 400 180" xmlns="http://www.w3.org/2000/svg"><rect width="400" height="180" fill="#0d2a45"/><rect x="0" y="90" width="400" height="90" fill="#164f75" fill-opacity="0.5"/><text x="200" y="60" text-anchor="middle" font-family="Georgia,serif" font-size="22" fill="#aed6f1" font-weight="bold">Рынок</text><text x="200" y="88" text-anchor="middle" font-family="Georgia,serif" font-size="18" fill="#7fb8e4">недвижимости</text><text x="200" y="112" text-anchor="middle" font-family="Georgia,serif" font-size="14" fill="rgba(255,255,255,0.4)">СПб · 2025</text><circle cx="50" cy="30" r="2" fill="white" fill-opacity="0.4"/><circle cx="350" cy="25" r="1.5" fill="white" fill-opacity="0.3"/><circle cx="30" cy="60" r="1" fill="white" fill-opacity="0.3"/><circle cx="380" cy="70" r="2" fill="white" fill-opacity="0.4"/></svg>
+        </div>
+        <div class="blog-body">
+          <div class="blog-meta"><span class="blog-cat">Аналитика</span><span class="blog-date">12 нояб. 2025</span><span class="blog-read">· 7 мин</span></div>
+          <div class="blog-title">Рынок недвижимости СПб в 2025: что происходит и куда двигаться покупателю</div>
+          <div class="blog-excerpt">Цены стабилизировались, ипотечные ставки снизились, предложение выросло. Разбираем, что это значит для тех, кто планирует покупку в ближайшие 6 месяцев.</div>
+        </div>
+      </div>
+      <div class="blog-card reveal">
+        <div class="blog-img">
+          <svg viewBox="0 0 400 180" xmlns="http://www.w3.org/2000/svg"><rect width="400" height="180" fill="#edf4fb"/><rect x="40" y="40" width="140" height="100" fill="#2e86c1" fill-opacity="0.15" rx="8"/><rect x="220" y="40" width="140" height="100" fill="#4e9fd3" fill-opacity="0.1" rx="8"/><text x="110" y="85" text-anchor="middle" font-family="Georgia" font-size="16" fill="#2e86c1">Купить</text><text x="110" y="105" text-anchor="middle" font-family="Georgia" font-size="24" fill="#1f6999" font-weight="bold">vs</text><text x="290" y="85" text-anchor="middle" font-family="Georgia" font-size="16" fill="#4e9fd3">Снять</text><line x1="198" y1="40" x2="198" y2="140" stroke="#aed6f1" stroke-width="2" stroke-dasharray="4"/></svg>
+        </div>
+        <div class="blog-body">
+          <div class="blog-meta"><span class="blog-cat">Советы</span><span class="blog-date">3 нояб. 2025</span><span class="blog-read">· 5 мин</span></div>
+          <div class="blog-title">Купить или арендовать? Честный расчёт для Петербурга в 2025 году</div>
+          <div class="blog-excerpt">Берём конкретную квартиру на Петроградке и считаем, что выгоднее — ипотека или аренда. Спойлер: ответ не очевидный.</div>
+        </div>
+      </div>
+      <div class="blog-card reveal">
+        <div class="blog-img">
+          <svg viewBox="0 0 400 180" xmlns="http://www.w3.org/2000/svg"><rect width="400" height="180" fill="#f7fafd"/><circle cx="200" cy="90" r="65" fill="#aed6f1" fill-opacity="0.2" stroke="#2e86c1" stroke-width="2" stroke-dasharray="8 4"/><text x="200" y="75" text-anchor="middle" font-family="Georgia" font-size="30" fill="#2e86c1" font-weight="300">12%</text><text x="200" y="98" text-anchor="middle" font-family="sans-serif" font-size="13" fill="#4e9fd3">годовых</text><text x="200" y="118" text-anchor="middle" font-family="sans-serif" font-size="11" fill="#6b8aaa">средняя доходность</text></svg>
+        </div>
+        <div class="blog-body">
+          <div class="blog-meta"><span class="blog-cat">Инвестиции</span><span class="blog-date">28 окт. 2025</span><span class="blog-read">· 9 мин</span></div>
+          <div class="blog-title">Инвестиции в аренду: 5 районов СПб с лучшей доходностью</div>
+          <div class="blog-excerpt">Анализ реальных сделок наших клиентов. Какие районы дают 12–15% годовых, а какие лучше обходить стороной инвесторам.</div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- CTA -->
+<section class="section section-white">
+  <div class="container">
+    <div class="cta-section reveal-scale">
+      <p class="eyebrow" style="justify-content:center;color:rgba(255,255,255,.6);margin-bottom:16px;">Готовы начать?</p>
+      <h2 class="cta-title">Первая консультация<br>— бесплатно</h2>
+      <p class="cta-subtitle">Расскажите о вашей задаче. Мы подберём объект, проверим юридическую чистоту и проведём сделку «под ключ».</p>
+      <div class="cta-btns">
+        <a href="contacts.html" class="btn btn-white btn-lg">Записаться на консультацию</a>
+        <a href="tel:+78123459090" class="btn btn-outline-white btn-lg">+7 (812) 345-90-90</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer class="footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <div class="footer-logo-name">Невский Берег</div>
+        <div class="footer-logo-tag">Агентство недвижимости</div>
+        <p class="footer-desc">Профессиональная команда в сфере недвижимости Санкт-Петербурга. Более 7 лет помогаем людям находить идеальное жильё и выгодно продавать объекты.</p>
+        <div class="footer-contacts">
+          <div class="footer-contact-item">📍 Санкт-Петербург, Невский пр., 58, оф. 412</div>
+          <div class="footer-contact-item">📞 <a href="tel:+78123459090">+7 (812) 345-90-90</a></div>
+          <div class="footer-contact-item">✉️ <a href="mailto:hello@nevsky-bereg.ru">hello@nevsky-bereg.ru</a></div>
+          <div class="footer-contact-item">🕐 Пн–Вс: 9:00–21:00</div>
+        </div>
+      </div>
+      <div>
+        <div class="footer-col-title">Объекты</div>
+        <div class="footer-links">
+          <a href="catalog.html" class="footer-link">Квартиры</a>
+          <a href="catalog.html" class="footer-link">Новостройки</a>
+          <a href="catalog.html" class="footer-link">Дома и таунхаусы</a>
+          <a href="catalog.html" class="footer-link">Коммерческая недвижимость</a>
+          <a href="catalog.html" class="footer-link">Аренда</a>
+        </div>
+      </div>
+      <div>
+        <div class="footer-col-title">Услуги</div>
+        <div class="footer-links">
+          <a href="services.html" class="footer-link">Покупка</a>
+          <a href="services.html" class="footer-link">Продажа</a>
+          <a href="services.html" class="footer-link">Аренда</a>
+          <a href="services.html" class="footer-link">Ипотека</a>
+          <a href="services.html" class="footer-link">Юридическое сопровождение</a>
+          <a href="services.html" class="footer-link">Инвестиции</a>
+        </div>
+      </div>
+      <div>
+        <div class="footer-col-title">Компания</div>
+        <div class="footer-links">
+          <a href="about.html" class="footer-link">О нас</a>
+          <a href="cases.html" class="footer-link">Кейсы</a>
+          <a href="reviews.html" class="footer-link">Отзывы</a>
+          <a href="blog.html" class="footer-link">Блог</a>
+          <a href="contacts.html" class="footer-link">Контакты</a>
+        </div>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <div class="footer-copy">© 2018–2025 Невский Берег. Лицензия риелторской деятельности №78-РД-0042.</div>
+      <div class="footer-socials">
+        <a href="#" class="footer-social" aria-label="ВКонтакте">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2C6.477 2 2 6.477 2 12s4.477 10 10 10 10-4.477 10-10S17.523 2 12 2zm5.5 13.5h-2c0 0-1.5-1.5-2-2-.5.667-1.5 2-1.5 2H10c0 0 2.5-3 3.5-4.5C12.5 9.5 10 7 10 7h2c0 0 1.5 1.5 2 2 .5-.667 1.5-2 1.5-2H17.5s-2.5 3-3.5 4.5C15 13 17.5 15.5 17.5 15.5z"/></svg>
+        </a>
+        <a href="#" class="footer-social" aria-label="Telegram">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm4.64 6.8l-1.7 8c-.12.54-.46.67-.93.42l-2.57-1.9-1.24 1.2c-.14.14-.25.25-.5.25l.18-2.56 4.6-4.15c.2-.18-.04-.28-.3-.1L7.74 15.1l-2.5-.78c-.54-.17-.55-.54.12-.8l9.74-3.75c.45-.16.84.11.54.03z"/></svg>
+        </a>
+        <a href="#" class="footer-social" aria-label="WhatsApp">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2C6.48 2 2 6.48 2 12c0 1.85.5 3.58 1.38 5.07L2 22l5.07-1.38C8.42 21.5 10.15 22 12 22c5.52 0 10-4.48 10-10S17.52 2 12 2zm4.74 13.68c-.2.56-1.16 1.07-1.6 1.14-.42.07-.95.1-1.54-.1-.35-.12-.81-.28-1.38-.56-2.43-1.05-4.02-3.52-4.14-3.68-.12-.17-1-1.33-1-2.54 0-1.22.64-1.82.87-2.07.22-.25.49-.31.65-.31.17 0 .34.01.48.01.16.01.36-.06.57.43.2.5.69 1.72.75 1.84.06.12.1.27.02.44-.08.17-.12.27-.24.41-.12.15-.25.33-.36.44-.12.12-.24.25-.1.49.14.24.62 1.02 1.33 1.65.91.82 1.68 1.07 1.92 1.19.24.12.38.1.52-.06.15-.17.6-.7.76-.93.16-.24.32-.2.54-.12.22.08 1.38.65 1.62.77.24.12.4.18.46.28.06.1.06.56-.14 1.12z"/></svg>
+        </a>
+      </div>
+    </div>
+  </div>
+</footer>
+
+<!-- FLOATING BTNS -->
+<div class="float-cta">
+  <div class="float-btn-wrap">
+    <span class="float-label">WhatsApp</span>
+    <a href="https://wa.me/78123459090" class="float-btn float-wa" aria-label="WhatsApp">
+      <svg width="22" height="22" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2C6.48 2 2 6.48 2 12c0 1.85.5 3.58 1.38 5.07L2 22l5.07-1.38C8.42 21.5 10.15 22 12 22c5.52 0 10-4.48 10-10S17.52 2 12 2zm4.74 13.68c-.2.56-1.16 1.07-1.6 1.14-.42.07-.95.1-1.54-.1-.35-.12-.81-.28-1.38-.56-2.43-1.05-4.02-3.52-4.14-3.68-.12-.17-1-1.33-1-2.54 0-1.22.64-1.82.87-2.07.22-.25.49-.31.65-.31.17 0 .34.01.48.01.16.01.36-.06.57.43.2.5.69 1.72.75 1.84.06.12.1.27.02.44-.08.17-.12.27-.24.41-.12.15-.25.33-.36.44-.12.12-.24.25-.1.49.14.24.62 1.02 1.33 1.65.91.82 1.68 1.07 1.92 1.19.24.12.38.1.52-.06.15-.17.6-.7.76-.93.16-.24.32-.2.54-.12.22.08 1.38.65 1.62.77.24.12.4.18.46.28.06.1.06.56-.14 1.12z"/></svg>
+    </a>
+  </div>
+  <div class="float-btn-wrap">
+    <span class="float-label">Звонок</span>
+    <a href="tel:+78123459090" class="float-btn" aria-label="Позвонить">
+      <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07A19.5 19.5 0 0 1 4.69 12a19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 3.6 1.11h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L7.91 8.69a16 16 0 0 0 6 6l.93-.92a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+    </a>
+  </div>
+</div>
+
+<button class="scroll-top" aria-label="Наверх">
+  <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M18 15l-6-6-6 6"/></svg>
+</button>
+
+<script src="js/main.js"></script>
+</body>
+</html>

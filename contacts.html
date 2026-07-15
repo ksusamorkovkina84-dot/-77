@@ -1,0 +1,292 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Контакты — Невский Берег</title>
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<nav class="nav" id="nav">
+  <a href="index.html" class="nav-logo"><span class="nav-logo-name">Невский Берег</span><span class="nav-logo-tag">Агентство недвижимости</span></a>
+  <div class="nav-links">
+    <a href="index.html" class="nav-link">Главная</a><a href="catalog.html" class="nav-link">Каталог</a><a href="services.html" class="nav-link">Услуги</a><a href="cases.html" class="nav-link">Кейсы</a><a href="about.html" class="nav-link">О нас</a><a href="blog.html" class="nav-link">Блог</a><a href="contacts.html" class="nav-link active">Контакты</a>
+  </div>
+  <div class="nav-actions"><a href="tel:+78123459090" class="nav-phone">+7 (812) 345-90-90</a><a href="#form" class="btn btn-primary btn-sm">Написать нам</a></div>
+  <button class="nav-burger"><span></span><span></span><span></span></button>
+</nav>
+<nav class="nav-mobile">
+  <a href="index.html" class="nav-link">Главная</a><a href="catalog.html" class="nav-link">Каталог</a><a href="services.html" class="nav-link">Услуги</a><a href="cases.html" class="nav-link">Кейсы</a><a href="about.html" class="nav-link">О нас</a><a href="blog.html" class="nav-link">Блог</a><a href="contacts.html" class="nav-link">Контакты</a>
+</nav>
+
+<section class="page-hero" style="min-height:320px;">
+  <div class="page-hero-bg"></div>
+  <div class="container">
+    <div class="page-hero-content">
+      <p class="eyebrow load-1"><span class="eyebrow-dot"></span>Будем рады помочь</p>
+      <h1 class="page-hero-title load-2">Свяжитесь<br>с нами</h1>
+      <p class="page-hero-sub load-3">Ответим в течение 15 минут с 8:00 до 22:00. Первая консультация — бесплатно.</p>
+    </div>
+  </div>
+</section>
+
+<!-- CONTACT CARDS -->
+<section class="section section-white">
+  <div class="container">
+    <div class="grid-4 stagger">
+      <div class="contact-card reveal">
+        <div class="contact-card-icon">
+          <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07A19.5 19.5 0 0 1 4.69 12a19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 3.6 1.11h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L7.91 8.69a16 16 0 0 0 6 6l.93-.92a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+        </div>
+        <div class="contact-card-label">Телефон</div>
+        <a href="tel:+78123459090" class="contact-card-value">+7 (812) 345-90-90</a>
+        <div class="contact-card-sub">Пн–Вс, 8:00–22:00</div>
+      </div>
+      <div class="contact-card reveal">
+        <div class="contact-card-icon">
+          <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+        </div>
+        <div class="contact-card-label">Email</div>
+        <a href="mailto:hello@nevsky-bereg.ru" class="contact-card-value">hello@nevsky-bereg.ru</a>
+        <div class="contact-card-sub">Ответим за 2 часа</div>
+      </div>
+      <div class="contact-card reveal">
+        <div class="contact-card-icon">
+          <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M21 10c0 7-9 13-9 13S3 17 3 10a9 9 0 1 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+        </div>
+        <div class="contact-card-label">Офис на Невском</div>
+        <div class="contact-card-value" style="font-size:16px;">Невский пр., 58, оф. 412</div>
+        <div class="contact-card-sub">м. Маяковская · 3 мин пешком</div>
+      </div>
+      <div class="contact-card reveal">
+        <div class="contact-card-icon">
+          <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M21 10c0 7-9 13-9 13S3 17 3 10a9 9 0 1 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+        </div>
+        <div class="contact-card-label">Офис Московский</div>
+        <div class="contact-card-value" style="font-size:16px;">Московский пр., 204, оф. 18</div>
+        <div class="contact-card-sub">м. Московская · 5 мин пешком</div>
+      </div>
+    </div>
+
+    <!-- MESSENGERS -->
+    <div class="messengers-row reveal" style="margin-top:40px;">
+      <p style="font-size:14px;color:var(--text-secondary);margin-bottom:16px;">Или напишите нам в мессенджере:</p>
+      <div style="display:flex;gap:12px;flex-wrap:wrap;">
+        <a href="https://wa.me/78123459090" class="messenger-btn messenger-wa">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2C6.48 2 2 6.48 2 12c0 1.85.5 3.58 1.38 5.07L2 22l5.07-1.38C8.42 21.5 10.15 22 12 22c5.52 0 10-4.48 10-10S17.52 2 12 2zm4.74 13.68c-.2.56-1.16 1.07-1.6 1.14-.42.07-.95.1-1.54-.1-.35-.12-.81-.28-1.38-.56-2.43-1.05-4.02-3.52-4.14-3.68-.12-.17-1-1.33-1-2.54 0-1.22.64-1.82.87-2.07.22-.25.49-.31.65-.31.17 0 .34.01.48.01.16.01.36-.06.57.43.2.5.69 1.72.75 1.84.06.12.1.27.02.44-.08.17-.12.27-.24.41-.12.15-.25.33-.36.44-.12.12-.24.25-.1.49.14.24.62 1.02 1.33 1.65.91.82 1.68 1.07 1.92 1.19.24.12.38.1.52-.06.15-.17.6-.7.76-.93.16-.24.32-.2.54-.12.22.08 1.38.65 1.62.77.24.12.4.18.46.28.06.1.06.56-.14 1.12z"/></svg>
+          WhatsApp
+        </a>
+        <a href="https://t.me/nevsky_bereg" class="messenger-btn messenger-tg">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm4.64 6.8l-1.7 8c-.12.54-.46.67-.93.42l-2.57-1.9-1.24 1.2c-.14.14-.25.25-.5.25l.18-2.56 4.6-4.15c.2-.18-.04-.28-.3-.1L7.74 15.1l-2.5-.78c-.54-.17-.55-.54.12-.8l9.74-3.75c.45-.16.84.11.54.03z"/></svg>
+          Telegram
+        </a>
+        <a href="viber://chat?number=+78123459090" class="messenger-btn" style="background:#7360f2;color:white;">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm4.94 13.79a1.07 1.07 0 0 1-.67.36c-.15.02-.3.02-.46-.02-1.24-.33-2.4-.9-3.4-1.68a10.7 10.7 0 0 1-2.37-2.37 8.6 8.6 0 0 1-1.68-3.4c-.1-.44.02-.9.33-1.22l.53-.54a.72.72 0 0 1 1.01 0l1.33 1.33a.72.72 0 0 1 0 1.01l-.44.44c-.1.1-.12.25-.05.38.3.57.7 1.1 1.19 1.56.47.47 1 .88 1.58 1.2.13.07.28.05.38-.05l.44-.44a.72.72 0 0 1 1.01 0l1.33 1.33c.28.28.28.73 0 1.01l-.06.1z"/></svg>
+          Viber
+        </a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- MAP + FORM -->
+<section class="section">
+  <div class="container">
+    <div class="contacts-layout">
+
+      <!-- MAP SVG -->
+      <div class="contacts-map reveal-left">
+        <div class="map-card">
+          <svg viewBox="0 0 520 380" xmlns="http://www.w3.org/2000/svg">
+            <defs>
+              <linearGradient id="mapbg" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#e8f4fb"/><stop offset="100%" stop-color="#deeefb"/></linearGradient>
+            </defs>
+            <!-- Map background -->
+            <rect width="520" height="380" fill="url(#mapbg)" rx="16"/>
+            <!-- Streets grid -->
+            <line x1="0" y1="90" x2="520" y2="90" stroke="#c8dff0" stroke-width="12"/>
+            <line x1="0" y1="90" x2="520" y2="90" stroke="white" stroke-width="10"/>
+            <line x1="0" y1="190" x2="520" y2="190" stroke="#c8dff0" stroke-width="8"/>
+            <line x1="0" y1="190" x2="520" y2="190" stroke="white" stroke-width="6"/>
+            <line x1="0" y1="290" x2="520" y2="290" stroke="#c8dff0" stroke-width="6"/>
+            <line x1="0" y1="290" x2="520" y2="290" stroke="white" stroke-width="4"/>
+            <line x1="100" y1="0" x2="100" y2="380" stroke="#c8dff0" stroke-width="6"/>
+            <line x1="100" y1="0" x2="100" y2="380" stroke="white" stroke-width="4"/>
+            <line x1="240" y1="0" x2="240" y2="380" stroke="#c8dff0" stroke-width="12"/>
+            <line x1="240" y1="0" x2="240" y2="380" stroke="white" stroke-width="10"/>
+            <line x1="380" y1="0" x2="380" y2="380" stroke="#c8dff0" stroke-width="6"/>
+            <line x1="380" y1="0" x2="380" y2="380" stroke="white" stroke-width="4"/>
+            <!-- Blocks -->
+            <rect x="108" y="98" width="124" height="84" fill="white" fill-opacity="0.7" rx="4"/>
+            <rect x="108" y="198" width="124" height="84" fill="white" fill-opacity="0.7" rx="4"/>
+            <rect x="248" y="98" width="124" height="84" fill="white" fill-opacity="0.7" rx="4"/>
+            <rect x="248" y="198" width="124" height="84" fill="white" fill-opacity="0.7" rx="4"/>
+            <rect x="8" y="98" width="84" height="84" fill="white" fill-opacity="0.5" rx="4"/>
+            <rect x="388" y="98" width="124" height="84" fill="white" fill-opacity="0.5" rx="4"/>
+            <!-- Nevsky pr label -->
+            <text x="260" y="86" text-anchor="middle" font-family="sans-serif" font-size="11" fill="#2e86c1" font-weight="600">Невский проспект</text>
+            <!-- Park / Neva -->
+            <rect x="0" y="0" width="520" height="70" fill="#aed6f1" fill-opacity="0.3" rx="0 0 0 0"/>
+            <text x="260" y="40" text-anchor="middle" font-family="sans-serif" font-size="13" fill="#2e86c1" fill-opacity="0.6">р. Нева</text>
+            <!-- Metro marker -->
+            <circle cx="240" cy="190" r="10" fill="#e8224a"/>
+            <text x="240" y="195" text-anchor="middle" font-family="sans-serif" font-size="11" fill="white" font-weight="bold">М</text>
+            <text x="240" y="212" text-anchor="middle" font-family="sans-serif" font-size="9" fill="#666">Маяковская</text>
+            <!-- Office pin -->
+            <circle cx="290" cy="155" r="18" fill="#2e86c1"/>
+            <circle cx="290" cy="155" r="12" fill="white"/>
+            <circle cx="290" cy="155" r="5" fill="#2e86c1"/>
+            <polygon points="290,178 283,162 297,162" fill="#2e86c1"/>
+            <text x="290" y="200" text-anchor="middle" font-family="sans-serif" font-size="10" fill="#1f6999" font-weight="600">Невский Берег</text>
+            <text x="290" y="213" text-anchor="middle" font-family="sans-serif" font-size="9" fill="#6b8aaa">Невский пр., 58</text>
+            <!-- Scale bar -->
+            <line x1="380" y1="355" x2="480" y2="355" stroke="#aed6f1" stroke-width="2"/>
+            <line x1="380" y1="350" x2="380" y2="360" stroke="#aed6f1" stroke-width="2"/>
+            <line x1="480" y1="350" x2="480" y2="360" stroke="#aed6f1" stroke-width="2"/>
+            <text x="430" y="348" text-anchor="middle" font-family="sans-serif" font-size="10" fill="#6b8aaa">500 м</text>
+          </svg>
+          <div class="map-overlay">
+            <div class="map-office">
+              <div class="map-office-name">Главный офис</div>
+              <div class="map-office-addr">Невский пр., 58, оф. 412</div>
+              <div class="map-office-metro">🚇 м. Маяковская · 3 мин</div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- FORM -->
+      <div class="contacts-form-wrap reveal-right" id="form">
+        <h2 style="font-family:var(--font-display);font-size:clamp(24px,2.5vw,36px);font-weight:300;color:var(--text-primary);letter-spacing:-.02em;margin-bottom:8px;">Отправьте заявку</h2>
+        <p style="font-size:15px;color:var(--text-secondary);margin-bottom:32px;">Заполните форму — свяжемся в течение 15 минут.</p>
+        <form class="ajax-form">
+          <div class="form-row-2">
+            <div class="form-group">
+              <label class="form-label">Имя *</label>
+              <input type="text" class="form-input" placeholder="Ваше имя" required>
+            </div>
+            <div class="form-group">
+              <label class="form-label">Телефон *</label>
+              <input type="tel" class="form-input" placeholder="+7 (___) ___-__-__" required>
+            </div>
+          </div>
+          <div class="form-group">
+            <label class="form-label">Email</label>
+            <input type="email" class="form-input" placeholder="example@mail.ru">
+          </div>
+          <div class="form-group">
+            <label class="form-label">Тип обращения</label>
+            <select class="form-input">
+              <option>Консультация по покупке</option>
+              <option>Хочу продать объект</option>
+              <option>Аренда</option>
+              <option>Ипотека</option>
+              <option>Инвестиции</option>
+              <option>Другое</option>
+            </select>
+          </div>
+          <div class="form-group">
+            <label class="form-label">Ваш вопрос или пожелание</label>
+            <textarea class="form-input" rows="4" placeholder="Опишите вашу ситуацию: бюджет, район, тип объекта, сроки…"></textarea>
+          </div>
+          <div class="form-group" style="display:flex;align-items:flex-start;gap:10px;">
+            <input type="checkbox" id="agree" style="margin-top:3px;accent-color:var(--accent);" required>
+            <label for="agree" style="font-size:13px;color:var(--text-secondary);line-height:1.5;">Согласен с <a href="#" style="color:var(--accent);">политикой конфиденциальности</a> и обработкой персональных данных</label>
+          </div>
+          <button type="submit" class="btn btn-primary btn-lg" style="width:100%;">Отправить заявку</button>
+          <p style="font-size:12px;color:var(--text-muted);text-align:center;margin-top:12px;">Работаем с 8:00 до 22:00 без выходных</p>
+        </form>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- OFFICE INFO -->
+<section class="section section-white">
+  <div class="container">
+    <div class="offices-grid">
+      <div class="office-card reveal">
+        <div class="office-name">Офис на Невском</div>
+        <div class="office-detail"><span>📍</span><span>Санкт-Петербург, Невский пр., 58, офис 412</span></div>
+        <div class="office-detail"><span>🚇</span><span>м. Маяковская (3 мин пешком), м. Площадь Восстания (5 мин)</span></div>
+        <div class="office-detail"><span>🕐</span><span>Пн–Вс: 9:00–21:00 (по записи до 22:00)</span></div>
+        <div class="office-detail"><span>🚗</span><span>Парковка: платная во дворе, 200 ₽/час</span></div>
+        <div class="office-detail"><span>📞</span><a href="tel:+78123459090">+7 (812) 345-90-90</a></div>
+      </div>
+      <div class="office-card reveal">
+        <div class="office-name">Офис Московский</div>
+        <div class="office-detail"><span>📍</span><span>Санкт-Петербург, Московский пр., 204, офис 18</span></div>
+        <div class="office-detail"><span>🚇</span><span>м. Московская (5 мин пешком)</span></div>
+        <div class="office-detail"><span>🕐</span><span>Пн–Пт: 9:00–20:00, Сб: 10:00–18:00</span></div>
+        <div class="office-detail"><span>🚗</span><span>Парковка: бесплатная во дворе</span></div>
+        <div class="office-detail"><span>📞</span><a href="tel:+78123450810">+7 (812) 345-08-10</a></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FAQ -->
+<section class="section">
+  <div class="container" style="max-width:760px;">
+    <div class="section-header" style="text-align:center;margin-bottom:40px;">
+      <p class="eyebrow" style="justify-content:center;">Частые вопросы</p>
+      <h2 class="section-title">Перед звонком</h2>
+    </div>
+    <div class="faq-list">
+      <div class="faq-item">
+        <button class="faq-question">Нужна ли предварительная запись для визита в офис?<svg class="faq-arrow" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 9l6 6 6-6"/></svg></button>
+        <div class="faq-answer"><p>Вы можете прийти без записи — встречаем всех. Но если вы хотите конкретного специалиста (например, юриста или ипотечного брокера), лучше записаться заранее по телефону или через форму выше — так мы гарантированно выделим нужного человека.</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-question">Сколько длится первая консультация?<svg class="faq-arrow" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 9l6 6 6-6"/></svg></button>
+        <div class="faq-answer"><p>Обычно 30–60 минут. За это время мы разберём вашу ситуацию, ответим на вопросы и предложим конкретный план действий. Консультация бесплатна и ни к чему не обязывает.</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-question">Можно ли получить консультацию онлайн?<svg class="faq-arrow" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 9l6 6 6-6"/></svg></button>
+        <div class="faq-answer"><p>Да, проводим консультации в Zoom, Telegram, WhatsApp и по телефону. Для иногородних клиентов — полностью дистанционное сопровождение сделки, включая юридическую проверку, переговоры и регистрацию.</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-question">В какое время лучше позвонить?<svg class="faq-arrow" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 9l6 6 6-6"/></svg></button>
+        <div class="faq-answer"><p>Принимаем звонки с 8:00 до 22:00 семь дней в неделю. Наиболее свободное время — будни с 10:00 до 13:00. Если не удаётся дозвониться — оставьте заявку на сайте, перезвоним в течение 15 минут.</p></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer class="footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <div class="footer-logo-name">Невский Берег</div>
+        <div class="footer-logo-tag">Агентство недвижимости</div>
+        <p class="footer-desc">Профессиональная команда в сфере недвижимости Санкт-Петербурга с 2018 года.</p>
+        <div class="footer-contacts">
+          <div class="footer-contact-item">📍 Невский пр., 58, оф. 412</div>
+          <div class="footer-contact-item">📞 <a href="tel:+78123459090">+7 (812) 345-90-90</a></div>
+          <div class="footer-contact-item">✉️ <a href="mailto:hello@nevsky-bereg.ru">hello@nevsky-bereg.ru</a></div>
+          <div class="footer-contact-item">🕐 Пн–Вс: 9:00–21:00</div>
+        </div>
+      </div>
+      <div><div class="footer-col-title">Объекты</div><div class="footer-links"><a href="catalog.html" class="footer-link">Квартиры</a><a href="catalog.html" class="footer-link">Новостройки</a><a href="catalog.html" class="footer-link">Дома</a><a href="catalog.html" class="footer-link">Аренда</a></div></div>
+      <div><div class="footer-col-title">Услуги</div><div class="footer-links"><a href="services.html" class="footer-link">Покупка</a><a href="services.html" class="footer-link">Продажа</a><a href="services.html" class="footer-link">Ипотека</a><a href="services.html" class="footer-link">Инвестиции</a><a href="services.html" class="footer-link">Юр. сопровождение</a></div></div>
+      <div><div class="footer-col-title">Компания</div><div class="footer-links"><a href="about.html" class="footer-link">О нас</a><a href="cases.html" class="footer-link">Кейсы</a><a href="reviews.html" class="footer-link">Отзывы</a><a href="blog.html" class="footer-link">Блог</a><a href="contacts.html" class="footer-link">Контакты</a></div></div>
+    </div>
+    <div class="footer-bottom">
+      <div class="footer-copy">© 2018–2025 Невский Берег. Лицензия риелторской деятельности №78-РД-0042. ИНН 7801234567.</div>
+      <div class="footer-socials">
+        <a href="#" class="footer-social" aria-label="ВКонтакте"><svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2C6.477 2 2 6.477 2 12s4.477 10 10 10 10-4.477 10-10S17.523 2 12 2zm5.5 13.5h-2s-1.5-1.5-2-2c-.5.667-1.5 2-1.5 2H10s2.5-3 3.5-4.5C12.5 9.5 10 7 10 7h2s1.5 1.5 2 2c.5-.667 1.5-2 1.5-2H17.5s-2.5 3-3.5 4.5C15 13 17.5 15.5 17.5 15.5z"/></svg></a>
+        <a href="#" class="footer-social" aria-label="Telegram"><svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm4.64 6.8l-1.7 8c-.12.54-.46.67-.93.42l-2.57-1.9-1.24 1.2c-.14.14-.25.25-.5.25l.18-2.56 4.6-4.15c.2-.18-.04-.28-.3-.1L7.74 15.1l-2.5-.78c-.54-.17-.55-.54.12-.8l9.74-3.75c.45-.16.84.11.54.03z"/></svg></a>
+      </div>
+    </div>
+  </div>
+</footer>
+<button class="scroll-top" aria-label="Наверх"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M18 15l-6-6-6 6"/></svg></button>
+
+<div class="float-cta">
+  <div class="float-btn-wrap"><span class="float-label">WhatsApp</span><a href="https://wa.me/78123459090" class="float-btn float-wa" aria-label="WhatsApp"><svg width="22" height="22" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2C6.48 2 2 6.48 2 12c0 1.85.5 3.58 1.38 5.07L2 22l5.07-1.38C8.42 21.5 10.15 22 12 22c5.52 0 10-4.48 10-10S17.52 2 12 2zm4.74 13.68c-.2.56-1.16 1.07-1.6 1.14-.42.07-.95.1-1.54-.1-.35-.12-.81-.28-1.38-.56-2.43-1.05-4.02-3.52-4.14-3.68-.12-.17-1-1.33-1-2.54 0-1.22.64-1.82.87-2.07.22-.25.49-.31.65-.31.17 0 .34.01.48.01.16.01.36-.06.57.43.2.5.69 1.72.75 1.84.06.12.1.27.02.44-.08.17-.12.27-.24.41-.12.15-.25.33-.36.44-.12.12-.24.25-.1.49.14.24.62 1.02 1.33 1.65.91.82 1.68 1.07 1.92 1.19.24.12.38.1.52-.06.15-.17.6-.7.76-.93.16-.24.32-.2.54-.12.22.08 1.38.65 1.62.77.24.12.4.18.46.28.06.1.06.56-.14 1.12z"/></svg></a></div>
+  <div class="float-btn-wrap"><span class="float-label">Звонок</span><a href="tel:+78123459090" class="float-btn" aria-label="Позвонить"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07A19.5 19.5 0 0 1 4.69 12a19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 3.6 1.11h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L7.91 8.69a16 16 0 0 0 6 6l.93-.92a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/></svg></a></div>
+</div>
+
+<script src="js/main.js"></script>
+</body>
+</html>

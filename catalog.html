@@ -1,0 +1,317 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Каталог объектов — Невский Берег</title>
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<nav class="nav" id="nav">
+  <a href="index.html" class="nav-logo"><span class="nav-logo-name">Невский Берег</span><span class="nav-logo-tag">Агентство недвижимости</span></a>
+  <div class="nav-links">
+    <a href="index.html" class="nav-link">Главная</a>
+    <a href="catalog.html" class="nav-link active">Каталог</a>
+    <a href="services.html" class="nav-link">Услуги</a>
+    <a href="cases.html" class="nav-link">Кейсы</a>
+    <a href="about.html" class="nav-link">О нас</a>
+    <a href="blog.html" class="nav-link">Блог</a>
+    <a href="contacts.html" class="nav-link">Контакты</a>
+  </div>
+  <div class="nav-actions">
+    <a href="tel:+78123459090" class="nav-phone">+7 (812) 345-90-90</a>
+    <a href="contacts.html" class="btn btn-primary btn-sm">Консультация</a>
+  </div>
+  <button class="nav-burger"><span></span><span></span><span></span></button>
+</nav>
+<nav class="nav-mobile">
+  <a href="index.html" class="nav-link">Главная</a><a href="catalog.html" class="nav-link">Каталог</a><a href="services.html" class="nav-link">Услуги</a><a href="cases.html" class="nav-link">Кейсы</a><a href="about.html" class="nav-link">О нас</a><a href="blog.html" class="nav-link">Блог</a><a href="contacts.html" class="nav-link">Контакты</a>
+</nav>
+
+<!-- PAGE HERO -->
+<section class="page-hero" style="min-height:320px;">
+  <div class="page-hero-bg"></div>
+  <div class="container">
+    <div class="page-hero-content">
+      <p class="eyebrow load-1"><span class="eyebrow-dot"></span>Недвижимость Санкт-Петербурга</p>
+      <h1 class="page-hero-title load-2" style="font-size:clamp(32px,4vw,56px);">Каталог объектов</h1>
+      <p class="page-hero-sub load-3" style="max-width:500px;">Более 200 актуальных объектов в Санкт-Петербурге. Обновляется ежедневно.</p>
+    </div>
+  </div>
+</section>
+
+<!-- SEARCH PANEL -->
+<section style="background:var(--bg-white);padding:32px 0;border-bottom:1px solid var(--border-light);position:sticky;top:72px;z-index:90;">
+  <div class="container">
+    <div class="search-panel">
+      <div class="search-field">
+        <label class="search-label">Тип сделки</label>
+        <select class="search-select">
+          <option>Все</option>
+          <option>Продажа</option>
+          <option>Аренда</option>
+        </select>
+      </div>
+      <div class="search-field">
+        <label class="search-label">Тип объекта</label>
+        <select class="search-select">
+          <option>Все</option>
+          <option>Квартира</option>
+          <option>Студия</option>
+          <option>Дом / Таунхаус</option>
+          <option>Коммерческая</option>
+        </select>
+      </div>
+      <div class="search-field">
+        <label class="search-label">Район</label>
+        <select class="search-select">
+          <option>Все районы</option>
+          <option>Центральный</option>
+          <option>Петроградский</option>
+          <option>Васильевский остров</option>
+          <option>Московский</option>
+          <option>Приморский</option>
+          <option>Выборгский</option>
+        </select>
+      </div>
+      <div class="search-field">
+        <label class="search-label">Бюджет</label>
+        <select class="search-select">
+          <option>Любой</option>
+          <option>До 5 млн ₽</option>
+          <option>5–10 млн ₽</option>
+          <option>10–20 млн ₽</option>
+          <option>20–50 млн ₽</option>
+          <option>Свыше 50 млн ₽</option>
+        </select>
+      </div>
+      <button class="btn btn-primary">
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="8"/><path d="M21 21l-4.35-4.35"/></svg>
+        Найти
+      </button>
+    </div>
+  </div>
+</section>
+
+<!-- FILTER BAR -->
+<section style="background:var(--bg-alt);padding:20px 0;">
+  <div class="container">
+    <div class="filter-bar">
+      <button class="filter-btn active">Все объекты <span class="filter-count">214</span></button>
+      <button class="filter-btn">Продажа <span class="filter-count">156</span></button>
+      <button class="filter-btn">Аренда <span class="filter-count">58</span></button>
+      <button class="filter-btn">Новостройки <span class="filter-count">44</span></button>
+      <button class="filter-btn">Элитная <span class="filter-count">19</span></button>
+      <button class="filter-btn">Инвестиции <span class="filter-count">31</span></button>
+    </div>
+  </div>
+</section>
+
+<!-- CATALOG GRID -->
+<section class="section section-white">
+  <div class="container">
+    <div class="catalog-header">
+      <div class="catalog-count">Найдено <strong>214 объекта</strong></div>
+      <div class="catalog-sort">
+        Сортировка:
+        <select class="search-select" style="padding:6px 12px;font-size:14px;">
+          <option>По дате</option>
+          <option>Дешевле</option>
+          <option>Дороже</option>
+          <option>По площади</option>
+        </select>
+      </div>
+    </div>
+
+    <div class="grid-3 stagger">
+
+      <!-- 1 -->
+      <div class="property-card reveal-scale">
+        <div class="property-img">
+          <span class="property-badge">Продажа</span>
+          <button class="property-fav" aria-label="В избранное"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/></svg></button>
+          <svg viewBox="0 0 400 220" xmlns="http://www.w3.org/2000/svg"><defs><linearGradient id="g1" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#c8e3f5"/><stop offset="100%" stop-color="#e8f4fb"/></linearGradient></defs><rect width="400" height="220" fill="url(#g1)"/><rect x="50" y="70" width="300" height="150" fill="#2e86c1" rx="4"/><rect x="60" y="80" width="280" height="135" fill="#1f6999" fill-opacity="0.4" rx="2"/><rect x="70" y="95" width="30" height="20" fill="white" fill-opacity="0.6" rx="2"/><rect x="110" y="95" width="30" height="20" fill="white" fill-opacity="0.6" rx="2"/><rect x="150" y="95" width="30" height="20" fill="white" fill-opacity="0.6" rx="2"/><rect x="220" y="95" width="30" height="20" fill="white" fill-opacity="0.6" rx="2"/><rect x="260" y="95" width="30" height="20" fill="white" fill-opacity="0.6" rx="2"/><rect x="300" y="95" width="40" height="20" fill="white" fill-opacity="0.6" rx="2"/><rect x="70" y="128" width="30" height="20" fill="white" fill-opacity="0.4" rx="2"/><rect x="110" y="128" width="30" height="20" fill="white" fill-opacity="0.4" rx="2"/><rect x="150" y="128" width="30" height="20" fill="white" fill-opacity="0.4" rx="2"/><rect x="260" y="128" width="30" height="20" fill="white" fill-opacity="0.4" rx="2"/><rect x="300" y="128" width="40" height="20" fill="white" fill-opacity="0.4" rx="2"/><rect x="165" y="168" width="70" height="52" fill="#164f75" rx="2 2 0 0"/></svg>
+        </div>
+        <div class="property-body">
+          <div class="property-price">18 500 000 ₽</div>
+          <div class="property-price-sub">309 167 ₽/м²</div>
+          <div class="property-name">3-комн. квартира у Невы</div>
+          <div class="property-address"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 10c0 7-9 13-9 13S3 17 3 10a9 9 0 1 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg> Петроградский р-н, наб. Карповки, 14</div>
+          <div class="property-params"><span class="property-param">60 м²</span><span class="property-param">3 комн.</span><span class="property-param">7/12 эт.</span></div>
+        </div>
+      </div>
+
+      <!-- 2 -->
+      <div class="property-card reveal-scale">
+        <div class="property-img">
+          <span class="property-badge badge-rent">Аренда</span>
+          <button class="property-fav" aria-label="В избранное"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/></svg></button>
+          <svg viewBox="0 0 400 220" xmlns="http://www.w3.org/2000/svg"><rect width="400" height="220" fill="#b8d4f0"/><rect x="0" y="190" width="400" height="30" fill="#aed6f1" fill-opacity="0.4"/><rect x="40" y="60" width="320" height="150" fill="#d4e8f5" rx="4"/><rect x="40" y="55" width="320" height="10" fill="#c8dff0"/><rect x="80" y="80" width="12" height="130" fill="#b8d4ea"/><rect x="108" y="80" width="12" height="130" fill="#b8d4ea"/><rect x="278" y="80" width="12" height="130" fill="#b8d4ea"/><rect x="306" y="80" width="12" height="130" fill="#b8d4ea"/><rect x="58" y="92" width="26" height="34" fill="white" fill-opacity="0.6" rx="13 13 2 2"/><rect x="134" y="92" width="26" height="34" fill="white" fill-opacity="0.6" rx="13 13 2 2"/><rect x="187" y="92" width="26" height="34" fill="white" fill-opacity="0.7" rx="13 13 2 2"/><rect x="240" y="92" width="26" height="34" fill="white" fill-opacity="0.6" rx="13 13 2 2"/><rect x="314" y="92" width="26" height="34" fill="white" fill-opacity="0.6" rx="13 13 2 2"/><rect x="180" y="168" width="40" height="52" fill="white" fill-opacity="0.4" rx="18 18 2 2"/><polygon points="100,55 200,22 300,55" fill="#c8dff0"/></svg>
+        </div>
+        <div class="property-body">
+          <div class="property-price">85 000 ₽/мес</div>
+          <div class="property-price-sub">Долгосрочная аренда</div>
+          <div class="property-name">Студия в историческом центре</div>
+          <div class="property-address"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 10c0 7-9 13-9 13S3 17 3 10a9 9 0 1 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg> Центральный р-н, ул. Рубинштейна, 7</div>
+          <div class="property-params"><span class="property-param">38 м²</span><span class="property-param">Студия</span><span class="property-param">4/5 эт.</span></div>
+        </div>
+      </div>
+
+      <!-- 3 -->
+      <div class="property-card reveal-scale">
+        <div class="property-img">
+          <span class="property-badge">Продажа</span>
+          <span class="property-badge-new">Новостройка</span>
+          <button class="property-fav" aria-label="В избранное"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/></svg></button>
+          <svg viewBox="0 0 400 220" xmlns="http://www.w3.org/2000/svg"><defs><linearGradient id="g3" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#4e9fd3"/><stop offset="100%" stop-color="#2e86c1"/></linearGradient></defs><rect width="400" height="220" fill="#deeefb"/><rect x="80" y="30" width="240" height="190" fill="url(#g3)" rx="6"/><rect x="86" y="36" width="30" height="178" fill="white" fill-opacity="0.12" rx="2"/><rect x="122" y="36" width="30" height="178" fill="white" fill-opacity="0.08" rx="2"/><rect x="158" y="36" width="30" height="178" fill="white" fill-opacity="0.1" rx="2"/><rect x="194" y="36" width="30" height="178" fill="white" fill-opacity="0.08" rx="2"/><rect x="230" y="36" width="30" height="178" fill="white" fill-opacity="0.12" rx="2"/><rect x="268" y="36" width="45" height="178" fill="white" fill-opacity="0.07" rx="2"/><rect x="92" y="55" width="18" height="12" fill="white" fill-opacity="0.7" rx="1"/><rect x="92" y="78" width="18" height="12" fill="white" fill-opacity="0.5" rx="1"/><rect x="92" y="101" width="18" height="12" fill="white" fill-opacity="0.6" rx="1"/><rect x="130" y="55" width="18" height="12" fill="white" fill-opacity="0.6" rx="1"/><rect x="200" y="70" width="18" height="12" fill="white" fill-opacity="0.5" rx="1"/><rect x="238" y="55" width="18" height="12" fill="white" fill-opacity="0.7" rx="1"/><polygon points="200,0 212,30 188,30" fill="#7fb8e4"/></svg>
+        </div>
+        <div class="property-body">
+          <div class="property-price">9 850 000 ₽</div>
+          <div class="property-price-sub">218 889 ₽/м²</div>
+          <div class="property-name">2-комн. новостройка · ЖК «Приморский»</div>
+          <div class="property-address"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 10c0 7-9 13-9 13S3 17 3 10a9 9 0 1 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg> Приморский р-н, пр. Авиаконструкторов, 45</div>
+          <div class="property-params"><span class="property-param">45 м²</span><span class="property-param">2 комн.</span><span class="property-param">14/24 эт.</span></div>
+        </div>
+      </div>
+
+      <!-- 4 -->
+      <div class="property-card reveal-scale">
+        <div class="property-img">
+          <span class="property-badge">Продажа</span>
+          <button class="property-fav" aria-label="В избранное"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/></svg></button>
+          <svg viewBox="0 0 400 220" xmlns="http://www.w3.org/2000/svg"><rect width="400" height="220" fill="#edf4fb"/><rect x="30" y="100" width="340" height="120" fill="#4e9fd3" fill-opacity="0.2"/><rect x="60" y="60" width="120" height="160" fill="#2e86c1" rx="3"/><rect x="200" y="80" width="160" height="140" fill="#1f6999" rx="3"/><rect x="220" y="50" width="100" height="170" fill="#4e9fd3" rx="3"/><rect x="68" y="75" width="16" height="12" fill="white" fill-opacity="0.6" rx="1"/><rect x="94" y="75" width="16" height="12" fill="white" fill-opacity="0.6" rx="1"/><rect x="120" y="75" width="16" height="12" fill="white" fill-opacity="0.6" rx="1"/><rect x="68" y="100" width="16" height="12" fill="white" fill-opacity="0.4" rx="1"/><rect x="94" y="100" width="16" height="12" fill="white" fill-opacity="0.4" rx="1"/><rect x="228" y="65" width="16" height="12" fill="white" fill-opacity="0.6" rx="1"/><rect x="256" y="65" width="16" height="12" fill="white" fill-opacity="0.6" rx="1"/><rect x="284" y="65" width="16" height="12" fill="white" fill-opacity="0.6" rx="1"/><rect x="228" y="92" width="16" height="12" fill="white" fill-opacity="0.4" rx="1"/><rect x="256" y="92" width="16" height="12" fill="white" fill-opacity="0.4" rx="1"/><rect x="88" y="165" width="40" height="55" fill="#164f75" rx="2 2 0 0"/></svg>
+        </div>
+        <div class="property-body">
+          <div class="property-price">45 800 000 ₽</div>
+          <div class="property-price-sub">508 889 ₽/м²</div>
+          <div class="property-name">Пентхаус · Петроградская сторона</div>
+          <div class="property-address"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 10c0 7-9 13-9 13S3 17 3 10a9 9 0 1 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg> Петроградский р-н, пр. Медиков, 10</div>
+          <div class="property-params"><span class="property-param">90 м²</span><span class="property-param">3 комн.</span><span class="property-param">22/22 эт.</span></div>
+        </div>
+      </div>
+
+      <!-- 5 -->
+      <div class="property-card reveal-scale">
+        <div class="property-img">
+          <span class="property-badge badge-rent">Аренда</span>
+          <button class="property-fav" aria-label="В избранное"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/></svg></button>
+          <svg viewBox="0 0 400 220" xmlns="http://www.w3.org/2000/svg"><rect width="400" height="220" fill="#f0f7fc"/><rect x="0" y="180" width="400" height="40" fill="#c8e3f5"/><rect x="50" y="80" width="300" height="120" fill="#2e86c1" fill-opacity="0.15" rx="8"/><rect x="70" y="95" width="80" height="60" fill="#aed6f1" rx="4"/><rect x="165" y="95" width="80" height="60" fill="#7fb8e4" rx="4"/><rect x="260" y="95" width="80" height="60" fill="#aed6f1" rx="4"/><rect x="80" y="100" width="20" height="14" fill="white" fill-opacity="0.7" rx="1"/><rect x="108" y="100" width="20" height="14" fill="white" fill-opacity="0.7" rx="1"/><rect x="175" y="100" width="20" height="14" fill="white" fill-opacity="0.7" rx="1"/><rect x="203" y="100" width="20" height="14" fill="white" fill-opacity="0.7" rx="1"/><rect x="270" y="100" width="20" height="14" fill="white" fill-opacity="0.7" rx="1"/><rect x="298" y="100" width="20" height="14" fill="white" fill-opacity="0.7" rx="1"/><rect x="165" y="168" width="70" height="32" fill="#2e86c1" fill-opacity="0.3" rx="2 2 0 0"/></svg>
+        </div>
+        <div class="property-body">
+          <div class="property-price">120 000 ₽/мес</div>
+          <div class="property-price-sub">Долгосрочная аренда</div>
+          <div class="property-name">3-комн. квартира на Невском</div>
+          <div class="property-address"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 10c0 7-9 13-9 13S3 17 3 10a9 9 0 1 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg> Центральный р-н, Невский пр., 112</div>
+          <div class="property-params"><span class="property-param">85 м²</span><span class="property-param">3 комн.</span><span class="property-param">3/6 эт.</span></div>
+        </div>
+      </div>
+
+      <!-- 6 -->
+      <div class="property-card reveal-scale">
+        <div class="property-img">
+          <span class="property-badge">Продажа</span>
+          <button class="property-fav" aria-label="В избранное"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/></svg></button>
+          <svg viewBox="0 0 400 220" xmlns="http://www.w3.org/2000/svg"><rect width="400" height="220" fill="#e0f0fa"/><rect x="0" y="175" width="400" height="45" fill="#7fb8e4" fill-opacity="0.3"/><rect x="100" y="50" width="200" height="170" fill="#1f6999" rx="4"/><polygon points="60,50 200,10 340,50" fill="#164f75"/><rect x="110" y="65" width="24" height="30" fill="white" fill-opacity="0.5" rx="12 12 2 2"/><rect x="150" y="65" width="24" height="30" fill="white" fill-opacity="0.5" rx="12 12 2 2"/><rect x="226" y="65" width="24" height="30" fill="white" fill-opacity="0.5" rx="12 12 2 2"/><rect x="266" y="65" width="24" height="30" fill="white" fill-opacity="0.5" rx="12 12 2 2"/><rect x="110" y="108" width="24" height="30" fill="white" fill-opacity="0.4" rx="12 12 2 2"/><rect x="150" y="108" width="24" height="30" fill="white" fill-opacity="0.4" rx="12 12 2 2"/><rect x="226" y="108" width="24" height="30" fill="white" fill-opacity="0.4" rx="12 12 2 2"/><rect x="266" y="108" width="24" height="30" fill="white" fill-opacity="0.4" rx="12 12 2 2"/><rect x="176" y="152" width="48" height="68" fill="#aed6f1" fill-opacity="0.4" rx="24 24 0 0"/></svg>
+        </div>
+        <div class="property-body">
+          <div class="property-price">14 200 000 ₽</div>
+          <div class="property-price-sub">302 128 ₽/м²</div>
+          <div class="property-name">2-комн. квартира · Классика</div>
+          <div class="property-address"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 10c0 7-9 13-9 13S3 17 3 10a9 9 0 1 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg> Васильевский остров, 7-я линия, 22</div>
+          <div class="property-params"><span class="property-param">47 м²</span><span class="property-param">2 комн.</span><span class="property-param">4/5 эт.</span></div>
+        </div>
+      </div>
+
+      <!-- 7 -->
+      <div class="property-card reveal-scale">
+        <div class="property-img">
+          <span class="property-badge">Продажа</span>
+          <span class="property-badge-new">Новостройка</span>
+          <button class="property-fav" aria-label="В избранное"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/></svg></button>
+          <svg viewBox="0 0 400 220" xmlns="http://www.w3.org/2000/svg"><rect width="400" height="220" fill="#f5f9fd"/><rect x="0" y="200" width="400" height="20" fill="#aed6f1" fill-opacity="0.4"/><rect x="30" y="60" width="160" height="160" fill="#4e9fd3" rx="4"/><rect x="210" y="40" width="160" height="180" fill="#2e86c1" rx="4"/><rect x="40" y="80" width="20" height="14" fill="white" fill-opacity="0.5" rx="1"/><rect x="70" y="80" width="20" height="14" fill="white" fill-opacity="0.5" rx="1"/><rect x="100" y="80" width="20" height="14" fill="white" fill-opacity="0.5" rx="1"/><rect x="130" y="80" width="20" height="14" fill="white" fill-opacity="0.5" rx="1"/><rect x="40" y="108" width="20" height="14" fill="white" fill-opacity="0.35" rx="1"/><rect x="70" y="108" width="20" height="14" fill="white" fill-opacity="0.35" rx="1"/><rect x="220" y="55" width="20" height="14" fill="white" fill-opacity="0.6" rx="1"/><rect x="252" y="55" width="20" height="14" fill="white" fill-opacity="0.6" rx="1"/><rect x="284" y="55" width="20" height="14" fill="white" fill-opacity="0.6" rx="1"/><rect x="316" y="55" width="20" height="14" fill="white" fill-opacity="0.6" rx="1"/><rect x="220" y="82" width="20" height="14" fill="white" fill-opacity="0.4" rx="1"/><rect x="252" y="82" width="20" height="14" fill="white" fill-opacity="0.4" rx="1"/><rect x="284" y="82" width="20" height="14" fill="white" fill-opacity="0.4" rx="1"/><rect x="220" y="109" width="20" height="14" fill="white" fill-opacity="0.3" rx="1"/><rect x="316" y="109" width="20" height="14" fill="white" fill-opacity="0.3" rx="1"/></svg>
+        </div>
+        <div class="property-body">
+          <div class="property-price">7 400 000 ₽</div>
+          <div class="property-price-sub">228 889 ₽/м²</div>
+          <div class="property-name">1-комн. квартира · ЖК «Северный свет»</div>
+          <div class="property-address"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 10c0 7-9 13-9 13S3 17 3 10a9 9 0 1 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg> Выборгский р-н, пр. Просвещения, 60</div>
+          <div class="property-params"><span class="property-param">36 м²</span><span class="property-param">1 комн.</span><span class="property-param">9/18 эт.</span></div>
+        </div>
+      </div>
+
+      <!-- 8 -->
+      <div class="property-card reveal-scale">
+        <div class="property-img">
+          <span class="property-badge">Продажа</span>
+          <button class="property-fav" aria-label="В избранное"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/></svg></button>
+          <svg viewBox="0 0 400 220" xmlns="http://www.w3.org/2000/svg"><rect width="400" height="220" fill="#e8f2fb"/><rect x="0" y="190" width="400" height="30" fill="#2e86c1" fill-opacity="0.1"/><rect x="120" y="80" width="160" height="140" fill="#2e86c1" rx="4 4 0 0"/><rect x="80" y="110" width="240" height="110" fill="#1f6999" rx="4 4 0 0"/><rect x="90" y="120" width="30" height="20" fill="white" fill-opacity="0.5" rx="2"/><rect x="135" y="120" width="30" height="20" fill="white" fill-opacity="0.5" rx="2"/><rect x="245" y="120" width="30" height="20" fill="white" fill-opacity="0.5" rx="2"/><rect x="290" y="120" width="30" height="20" fill="white" fill-opacity="0.5" rx="2"/><rect x="90" y="155" width="30" height="20" fill="white" fill-opacity="0.35" rx="2"/><rect x="245" y="155" width="30" height="20" fill="white" fill-opacity="0.35" rx="2"/><rect x="180" y="160" width="40" height="60" fill="#aed6f1" fill-opacity="0.4" rx="2 2 0 0"/><rect x="130" y="90" width="22" height="16" fill="white" fill-opacity="0.5" rx="1"/><rect x="162" y="90" width="22" height="16" fill="white" fill-opacity="0.5" rx="1"/><rect x="216" y="90" width="22" height="16" fill="white" fill-opacity="0.5" rx="1"/><rect x="248" y="90" width="22" height="16" fill="white" fill-opacity="0.5" rx="1"/></svg>
+        </div>
+        <div class="property-body">
+          <div class="property-price">22 100 000 ₽</div>
+          <div class="property-price-sub">315 714 ₽/м²</div>
+          <div class="property-name">4-комн. квартира · Московский р-н</div>
+          <div class="property-address"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 10c0 7-9 13-9 13S3 17 3 10a9 9 0 1 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg> Московский р-н, Московский пр., 196</div>
+          <div class="property-params"><span class="property-param">70 м²</span><span class="property-param">4 комн.</span><span class="property-param">5/9 эт.</span></div>
+        </div>
+      </div>
+
+      <!-- 9 -->
+      <div class="property-card reveal-scale">
+        <div class="property-img">
+          <span class="property-badge badge-rent">Аренда</span>
+          <button class="property-fav" aria-label="В избранное"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/></svg></button>
+          <svg viewBox="0 0 400 220" xmlns="http://www.w3.org/2000/svg"><rect width="400" height="220" fill="#d0e8f5"/><rect x="0" y="185" width="400" height="35" fill="#7fb8e4" fill-opacity="0.4"/><rect x="50" y="90" width="300" height="130" fill="#4e9fd3" fill-opacity="0.3" rx="4"/><rect x="60" y="98" width="80" height="50" fill="white" fill-opacity="0.4" rx="3"/><rect x="160" y="98" width="80" height="50" fill="white" fill-opacity="0.4" rx="3"/><rect x="260" y="98" width="80" height="50" fill="white" fill-opacity="0.4" rx="3"/><rect x="70" y="106" width="18" height="10" fill="#2e86c1" fill-opacity="0.5" rx="1"/><rect x="96" y="106" width="18" height="10" fill="#2e86c1" fill-opacity="0.5" rx="1"/><rect x="170" y="106" width="18" height="10" fill="#2e86c1" fill-opacity="0.5" rx="1"/><rect x="196" y="106" width="18" height="10" fill="#2e86c1" fill-opacity="0.5" rx="1"/><rect x="270" y="106" width="18" height="10" fill="#2e86c1" fill-opacity="0.5" rx="1"/><rect x="296" y="106" width="18" height="10" fill="#2e86c1" fill-opacity="0.5" rx="1"/><rect x="165" y="158" width="70" height="62" fill="#2e86c1" fill-opacity="0.25" rx="2 2 0 0"/></svg>
+        </div>
+        <div class="property-body">
+          <div class="property-price">55 000 ₽/мес</div>
+          <div class="property-price-sub">Долгосрочная аренда</div>
+          <div class="property-name">1-комн. квартира · Звёздная</div>
+          <div class="property-address"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 10c0 7-9 13-9 13S3 17 3 10a9 9 0 1 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg> Московский р-н, ул. Типанова, 34</div>
+          <div class="property-params"><span class="property-param">42 м²</span><span class="property-param">1 комн.</span><span class="property-param">6/16 эт.</span></div>
+        </div>
+      </div>
+
+    </div>
+
+    <!-- PAGINATION -->
+    <div class="pagination">
+      <button class="page-btn active">1</button>
+      <button class="page-btn">2</button>
+      <button class="page-btn">3</button>
+      <span class="page-dots">…</span>
+      <button class="page-btn">24</button>
+      <button class="page-btn page-next">Следующая <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12H19M19 12L12 5M19 12L12 19"/></svg></button>
+    </div>
+
+  </div>
+</section>
+
+<!-- CONSULT BANNER -->
+<section class="section" style="padding-top:0;">
+  <div class="container">
+    <div class="cta-section reveal-scale">
+      <h2 class="cta-title">Не нашли нужный объект?</h2>
+      <p class="cta-subtitle">Опишите вашу задачу — мы подберём объекты из закрытой базы и уведомим о новых поступлениях первыми.</p>
+      <div class="cta-btns">
+        <a href="contacts.html" class="btn btn-white btn-lg">Оставить заявку на подбор</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer class="footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div><div class="footer-logo-name">Невский Берег</div><div class="footer-logo-tag">Агентство недвижимости</div><p class="footer-desc">Профессиональная команда в сфере недвижимости Санкт-Петербурга с 2018 года.</p><div class="footer-contacts"><div class="footer-contact-item">📍 Невский пр., 58, оф. 412</div><div class="footer-contact-item">📞 <a href="tel:+78123459090">+7 (812) 345-90-90</a></div></div></div>
+      <div><div class="footer-col-title">Объекты</div><div class="footer-links"><a href="catalog.html" class="footer-link">Квартиры</a><a href="catalog.html" class="footer-link">Новостройки</a><a href="catalog.html" class="footer-link">Аренда</a></div></div>
+      <div><div class="footer-col-title">Услуги</div><div class="footer-links"><a href="services.html" class="footer-link">Покупка</a><a href="services.html" class="footer-link">Продажа</a><a href="services.html" class="footer-link">Ипотека</a></div></div>
+      <div><div class="footer-col-title">Компания</div><div class="footer-links"><a href="about.html" class="footer-link">О нас</a><a href="cases.html" class="footer-link">Кейсы</a><a href="reviews.html" class="footer-link">Отзывы</a><a href="contacts.html" class="footer-link">Контакты</a></div></div>
+    </div>
+    <div class="footer-bottom"><div class="footer-copy">© 2018–2025 Невский Берег. Лицензия №78-РД-0042.</div></div>
+  </div>
+</footer>
+<button class="scroll-top" aria-label="Наверх"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M18 15l-6-6-6 6"/></svg></button>
+<script src="js/main.js"></script>
+</body>
+</html>
